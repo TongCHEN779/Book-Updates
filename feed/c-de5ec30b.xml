@@ -4,7 +4,7 @@
   <title>New Books · 文学</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Sat, 28 Nov 2026 01:30:36 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 23:45:44 +0000</lastBuildDate>
   <item>
     <title>被偷走的树</title>
     <link>https://book.douban.com/subject/38627394/</link>
@@ -20,11 +20,25 @@
     <description><![CDATA[村上春树 · 上海译文出版社 · 2026-11-01]]></description>
   </item>
   <item>
+    <title>中等偏上的脸</title>
+    <link>https://book.douban.com/subject/38936012/</link>
+    <guid isPermaLink="false">h:2952884372a7ef67</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[洗奶娃 · 上海人民出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
     <title>名探偵のはらわた</title>
     <link>https://book.douban.com/subject/35146075/</link>
     <guid isPermaLink="false">h:949bd04d9164809c</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[白井智之 · 新潮社 · 2026-10-01]]></description>
+  </item>
+  <item>
+    <title>吉陵春秋</title>
+    <link>https://book.douban.com/subject/38362466/</link>
+    <guid isPermaLink="false">h:3b88c027c409e06c</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[李永平 · 重庆出版社 · 2026-10-01]]></description>
   </item>
   <item>
     <title>人类考察箴言录</title>
@@ -340,20 +354,6 @@
     <guid isPermaLink="false">h:b20c167838c4f811</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[巴列-因克兰 · 人民文学出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>马迭尔屋顶的落霞</title>
-    <link>https://book.douban.com/subject/38930558/</link>
-    <guid isPermaLink="false">h:80b60ac7fc1779b2</guid>
-    <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[杨川庆 · 北京联合出版公司 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>布考斯基传：锁在疯狂生活怀中</title>
-    <link>https://book.douban.com/subject/38553880/</link>
-    <guid isPermaLink="false">h:86c7e322ea9937ac</guid>
-    <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[霍华德·索内斯 · 广西师范大学出版社 · 2026-09-01]]></description>
   </item>
 </channel>
 </rss>

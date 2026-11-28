@@ -4,7 +4,14 @@
   <title>New Books · machine learning</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Sat, 28 Nov 2026 01:30:36 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 23:45:44 +0000</lastBuildDate>
+  <item>
+    <title>Jokes Make Doctrine</title>
+    <link>https://openlibrary.org/works/OL46545661W</link>
+    <guid isPermaLink="false">isbn:9798144406376</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[Solana Anima Delamor, Trinity Augustine Delamor, Lucian Emberhold Delamor · Delamor Press · 2026-01-01]]></description>
+  </item>
   <item>
     <title>Harness Engineering</title>
     <link>https://openlibrary.org/works/OL46019966W</link>

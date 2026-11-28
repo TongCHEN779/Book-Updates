@@ -4,7 +4,7 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Sat, 28 Nov 2026 01:30:36 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 23:45:44 +0000</lastBuildDate>
   <item>
     <title>被偷走的树</title>
     <link>https://book.douban.com/subject/38627394/</link>
@@ -20,6 +20,13 @@
     <description><![CDATA[村上春树 · 上海译文出版社 · 2026-11-01]]></description>
   </item>
   <item>
+    <title>中等偏上的脸</title>
+    <link>https://book.douban.com/subject/38936012/</link>
+    <guid isPermaLink="false">h:2952884372a7ef67</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[洗奶娃 · 上海人民出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
     <title>名探偵のはらわた</title>
     <link>https://book.douban.com/subject/35146075/</link>
     <guid isPermaLink="false">h:949bd04d9164809c</guid>
@@ -32,6 +39,20 @@
     <guid isPermaLink="false">h:f0eadd6bd9c17d94</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[卡斯滕·哈里斯 · 上海人民出版社 · 2026-10-01]]></description>
+  </item>
+  <item>
+    <title>腓尼基人：古代世界的紫色帝国</title>
+    <link>https://book.douban.com/subject/38500096/</link>
+    <guid isPermaLink="false">h:eb6399b14e9408e6</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[格哈德·赫尔姆 · 商务印书馆 · 2026-10-01]]></description>
+  </item>
+  <item>
+    <title>吉陵春秋</title>
+    <link>https://book.douban.com/subject/38362466/</link>
+    <guid isPermaLink="false">h:3b88c027c409e06c</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[李永平 · 重庆出版社 · 2026-10-01]]></description>
   </item>
   <item>
     <title>Coffee and Jesus</title>
@@ -60,6 +81,13 @@
     <guid isPermaLink="false">isbn:9798990664463</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[Mark Horacek · Mark J Horacek · 2026-01-01]]></description>
+  </item>
+  <item>
+    <title>Jokes Make Doctrine</title>
+    <link>https://openlibrary.org/works/OL46545661W</link>
+    <guid isPermaLink="false">isbn:9798144406376</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[Solana Anima Delamor, Trinity Augustine Delamor, Lucian Emberhold Delamor · Delamor Press · 2026-01-01]]></description>
   </item>
   <item>
     <title>人类考察箴言录</title>
@@ -326,34 +354,6 @@
     <guid isPermaLink="false">h:ffa776379537bac6</guid>
     <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[罗伯特·达恩顿 · 中信出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>离地生根：植物、边界与归属之间</title>
-    <link>https://book.douban.com/subject/38408074/</link>
-    <guid isPermaLink="false">h:7f4b4ffde822c39c</guid>
-    <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[李洁珂（Jessica J. Lee） · 上海书店出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>卡夫卡：为生而写</title>
-    <link>https://book.douban.com/subject/38553865/</link>
-    <guid isPermaLink="false">h:adbd1527aa14257d</guid>
-    <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[吕迪格·萨弗兰斯基 · 广西师范大学出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>追忆往还录：普鲁斯特、纪德通信集</title>
-    <link>https://book.douban.com/subject/38651057/</link>
-    <guid isPermaLink="false">h:1d7b9f0d4a248069</guid>
-    <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[马塞尔·普鲁斯特 · 四川文艺出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>歧途</title>
-    <link>https://book.douban.com/subject/37938903/</link>
-    <guid isPermaLink="false">h:531e38eb13183edf</guid>
-    <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[乔伊斯·卡罗尔·欧茨 · 北京联合出版公司 · 2026-10-01]]></description>
   </item>
 </channel>
 </rss>

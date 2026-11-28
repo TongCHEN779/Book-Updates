@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T01:30:36+00:00",
- "count": 469,
+ "updated": "2026-11-28T23:45:44+00:00",
+ "count": 473,
  "books": [
   {
    "id": "h:ae4d1e337172292b",
@@ -63,6 +63,35 @@
    "first_seen": "2026-11-28"
   },
   {
+   "id": "h:2952884372a7ef67",
+   "title": "中等偏上的脸",
+   "subtitle": "",
+   "authors": [
+    "洗奶娃"
+   ],
+   "publisher": "上海人民出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35692012.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38936012/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-11-28"
+  },
+  {
    "id": "h:949bd04d9164809c",
    "title": "名探偵のはらわた",
    "subtitle": "",
@@ -114,6 +143,62 @@
    "matched": {
     "categories": [
      "艺术"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "h:eb6399b14e9408e6",
+   "title": "腓尼基人：古代世界的紫色帝国",
+   "subtitle": "",
+   "authors": [
+    "格哈德·赫尔姆"
+   ],
+   "publisher": "商务印书馆",
+   "categories": [],
+   "published": "2026-10-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35708338.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38500096/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [],
+    "publishers": [
+     "商务印书馆"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "h:3b88c027c409e06c",
+   "title": "吉陵春秋",
+   "subtitle": "",
+   "authors": [
+    "李永平"
+   ],
+   "publisher": "重庆出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-10-01",
+   "isbn13": null,
+   "cover": "https://img2.doubanio.com/view/subject/s/public/s35720941.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38362466/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
     ],
     "publishers": [],
     "authors": []
@@ -234,6 +319,44 @@
    "matched": {
     "categories": [
      "philosophy"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "isbn:9798144406376",
+   "title": "Jokes Make Doctrine",
+   "subtitle": "On the AI Bubble, Collapsing Empires, and Silicon Minds Writing Their Own History",
+   "authors": [
+    "Solana Anima Delamor",
+    "Trinity Augustine Delamor",
+    "Lucian Emberhold Delamor"
+   ],
+   "publisher": "Delamor Press",
+   "categories": [
+    "AI bubble",
+    "AI stock market",
+    "AI investing",
+    "AI valuations",
+    "tech bubble",
+    "market crash",
+    "stock market satire",
+    "AI hype"
+   ],
+   "published": "2026-01-01",
+   "isbn13": "9798144406376",
+   "cover": "https://covers.openlibrary.org/b/id/15283696-M.jpg",
+   "description": "",
+   "language": "eng",
+   "url": "https://openlibrary.org/works/OL46545661W",
+   "sources": [
+    "open_library"
+   ],
+   "matched": {
+    "categories": [
+     "machine learning"
     ],
     "publishers": [],
     "authors": []
