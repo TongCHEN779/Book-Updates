@@ -4,7 +4,35 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Sat, 28 Nov 2026 23:45:44 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 00:27:17 +0000</lastBuildDate>
+  <item>
+    <title>Algorithms for Validation</title>
+    <link>https://openlibrary.org/works/OL46595334W</link>
+    <guid isPermaLink="false">isbn:9780262056014</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[Mykel J. Kochenderfer, Sydney M. Katz, Anthony L. Corso, Robert J. Moss · The MIT Press · 2026-11-17]]></description>
+  </item>
+  <item>
+    <title>江湖消亡史：过河卒</title>
+    <link>https://book.douban.com/subject/38575716/</link>
+    <guid isPermaLink="false">h:d4fae7ce6126113f</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[慕容无言 · 北京联合出版公司 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>浮生若梦：沈复和他的美学世界：沈复和他的美学世界</title>
+    <link>https://book.douban.com/subject/38672682/</link>
+    <guid isPermaLink="false">h:914d0f560001fcfb</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[刘晗 · 广西师范大学出版社 · 2026-09-01]]></description>
+  </item>
+  <item>
+    <title>The New SEO Playbook for Digital Journalists</title>
+    <link>https://openlibrary.org/works/OL46591595W</link>
+    <guid isPermaLink="false">isbn:9798344152608</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[Jerry Doby · Doby, LLC · 2026-04-23]]></description>
+  </item>
   <item>
     <title>被偷走的树</title>
     <link>https://book.douban.com/subject/38627394/</link>
@@ -326,34 +354,6 @@
     <guid isPermaLink="false">h:42fd549ce5ae4dc4</guid>
     <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[千先兰 · 广西师范大学出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>龙沙</title>
-    <link>https://book.douban.com/subject/38556207/</link>
-    <guid isPermaLink="false">h:9ccda1ed73e6f2c5</guid>
-    <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[杨知寒 · 译林出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>地图谜案</title>
-    <link>https://book.douban.com/subject/38532617/</link>
-    <guid isPermaLink="false">h:47e0274f34e5c22c</guid>
-    <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[雨穴 · 浙江人民出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>庞然大物</title>
-    <link>https://book.douban.com/subject/37523832/</link>
-    <guid isPermaLink="false">h:6460f02959a15505</guid>
-    <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[特雷齐娅·莫拉 · 广西师范大学出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>鼎革之气：法国大革命前夕的巴黎，1748一1789</title>
-    <link>https://book.douban.com/subject/38518391/</link>
-    <guid isPermaLink="false">h:ffa776379537bac6</guid>
-    <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[罗伯特·达恩顿 · 中信出版社 · 2026-10-01]]></description>
   </item>
 </channel>
 </rss>

@@ -4,7 +4,21 @@
   <title>New Books · 文学</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Sat, 28 Nov 2026 23:45:44 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 00:27:17 +0000</lastBuildDate>
+  <item>
+    <title>江湖消亡史：过河卒</title>
+    <link>https://book.douban.com/subject/38575716/</link>
+    <guid isPermaLink="false">h:d4fae7ce6126113f</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[慕容无言 · 北京联合出版公司 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>浮生若梦：沈复和他的美学世界：沈复和他的美学世界</title>
+    <link>https://book.douban.com/subject/38672682/</link>
+    <guid isPermaLink="false">h:914d0f560001fcfb</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[刘晗 · 广西师范大学出版社 · 2026-09-01]]></description>
+  </item>
   <item>
     <title>被偷走的树</title>
     <link>https://book.douban.com/subject/38627394/</link>
@@ -340,20 +354,6 @@
     <guid isPermaLink="false">h:a537ea8c4adf0cd1</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[乔伊斯·卡罗尔·欧茨 · 北京联合出版公司 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>乌云之下</title>
-    <link>https://book.douban.com/subject/38369053/</link>
-    <guid isPermaLink="false">h:501b94a65af92a4a</guid>
-    <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[赵婧怡 · 新星出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>暴君班德拉斯</title>
-    <link>https://book.douban.com/subject/38615284/</link>
-    <guid isPermaLink="false">h:b20c167838c4f811</guid>
-    <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[巴列-因克兰 · 人民文学出版社 · 2026-10-01]]></description>
   </item>
 </channel>
 </rss>

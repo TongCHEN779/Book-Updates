@@ -1,7 +1,128 @@
 {
- "updated": "2026-11-28T23:45:44+00:00",
- "count": 473,
+ "updated": "2026-11-30T00:27:17+00:00",
+ "count": 477,
  "books": [
+  {
+   "id": "isbn:9780262056014",
+   "title": "Algorithms for Validation",
+   "subtitle": "",
+   "authors": [
+    "Mykel J. Kochenderfer",
+    "Sydney M. Katz",
+    "Anthony L. Corso",
+    "Robert J. Moss"
+   ],
+   "publisher": "The MIT Press",
+   "categories": [],
+   "published": "2026-11-17",
+   "isbn13": "9780262056014",
+   "cover": "https://covers.openlibrary.org/b/id/15286234-M.jpg",
+   "description": "",
+   "language": "eng",
+   "url": "https://openlibrary.org/works/OL46595334W",
+   "sources": [
+    "open_library"
+   ],
+   "matched": {
+    "categories": [],
+    "publishers": [
+     "MIT Press"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "h:d4fae7ce6126113f",
+   "title": "江湖消亡史：过河卒",
+   "subtitle": "",
+   "authors": [
+    "慕容无言"
+   ],
+   "publisher": "北京联合出版公司",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35705328.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38575716/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "h:914d0f560001fcfb",
+   "title": "浮生若梦：沈复和他的美学世界：沈复和他的美学世界",
+   "subtitle": "",
+   "authors": [
+    "刘晗"
+   ],
+   "publisher": "广西师范大学出版社",
+   "categories": [
+    "文学"
+   ],
+   "published": "2026-09-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35627230.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38672682/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "isbn:9798344152608",
+   "title": "The New SEO Playbook for Digital Journalists",
+   "subtitle": "Boosting Visibility in Digital News",
+   "authors": [
+    "Jerry Doby"
+   ],
+   "publisher": "Doby, LLC",
+   "categories": [
+    "Search engine optimization",
+    "Digital journalism",
+    "Digital news",
+    "Journalism",
+    "Online publishing"
+   ],
+   "published": "2026-04-23",
+   "isbn13": "9798344152608",
+   "cover": "",
+   "description": "",
+   "language": "eng",
+   "url": "https://openlibrary.org/works/OL46591595W",
+   "sources": [
+    "open_library"
+   ],
+   "matched": {
+    "categories": [
+     "optimization"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-11-30"
+  },
   {
    "id": "h:ae4d1e337172292b",
    "title": "被偷走的树",

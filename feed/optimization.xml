@@ -4,7 +4,14 @@
   <title>New Books · optimization</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Sat, 28 Nov 2026 23:45:44 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 00:27:17 +0000</lastBuildDate>
+  <item>
+    <title>The New SEO Playbook for Digital Journalists</title>
+    <link>https://openlibrary.org/works/OL46591595W</link>
+    <guid isPermaLink="false">isbn:9798344152608</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[Jerry Doby · Doby, LLC · 2026-04-23]]></description>
+  </item>
   <item>
     <title>The Marketing Machinist</title>
     <link>https://openlibrary.org/works/OL46498867W</link>
