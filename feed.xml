@@ -4,7 +4,70 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Mon, 30 Nov 2026 00:27:17 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 08:36:08 +0000</lastBuildDate>
+  <item>
+    <title>伟大的异乡人：福柯论文学与语言</title>
+    <link>https://book.douban.com/subject/38446081/</link>
+    <guid isPermaLink="false">h:b5fb0dbec7ec2991</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[米歇尔·福柯 · 生活·读书·新知三联书店 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>烟火蒸腾：《金瓶梅》中的明代生活世界</title>
+    <link>https://book.douban.com/subject/37532741/</link>
+    <guid isPermaLink="false">h:f80f44f503335327</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[占芳 · 北京大学出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>狸猫幻形：日本大众文化中的“角色”</title>
+    <link>https://book.douban.com/subject/39011439/</link>
+    <guid isPermaLink="false">h:50bd9ceedc4b2b4f</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[荒木浩 · 北京大学出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>楚弓计划</title>
+    <link>https://book.douban.com/subject/37308184/</link>
+    <guid isPermaLink="false">h:b34fe5dd94b05eb7</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[马伯庸 · 上海文艺出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>事物的力量</title>
+    <link>https://book.douban.com/subject/38671941/</link>
+    <guid isPermaLink="false">h:604118f4b503c8b5</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[西蒙娜·德·波伏瓦 · 上海译文出版社 · 2026-11-20]]></description>
+  </item>
+  <item>
+    <title>失败：如何踉跄前行</title>
+    <link>https://book.douban.com/subject/38913518/</link>
+    <guid isPermaLink="false">h:54eb45e51def4a39</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[克拉罗 · 中信出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>螃蟹挥钳而来</title>
+    <link>https://book.douban.com/subject/38904204/</link>
+    <guid isPermaLink="false">h:2f023677125c2c15</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[杨雪菲 · 人民文学出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>洞</title>
+    <link>https://book.douban.com/subject/38561739/</link>
+    <guid isPermaLink="false">h:d9984ba87be3c030</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[片惠英 · 江苏凤凰文艺出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>假如比尔街可以作证</title>
+    <link>https://book.douban.com/subject/38582255/</link>
+    <guid isPermaLink="false">h:85a10514ac3fcc2f</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[詹姆斯·鲍德温 · 中信出版社 · 2026-10-01]]></description>
+  </item>
   <item>
     <title>Algorithms for Validation</title>
     <link>https://openlibrary.org/works/OL46595334W</link>
@@ -291,69 +354,6 @@
     <guid isPermaLink="false">h:a98c11a2700a730f</guid>
     <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[博胡米尔·赫拉巴尔 · 广西师范大学出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>钟表匠的陷阱</title>
-    <link>https://book.douban.com/subject/38176031/</link>
-    <guid isPermaLink="false">h:4464f8868600e0ce</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[杰夫里·迪弗 · 新星出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>西方神秘学传统</title>
-    <link>https://book.douban.com/subject/38535483/</link>
-    <guid isPermaLink="false">h:8cf41e977acb2c40</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[尼古拉斯·古德里克-克拉克 · 商务印书馆 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>白痴</title>
-    <link>https://book.douban.com/subject/38632499/</link>
-    <guid isPermaLink="false">h:f4a072633ff61773</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[陀思妥耶夫斯基 · 江苏凤凰文艺出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>外包自我：市场如何重塑我们的生活</title>
-    <link>https://book.douban.com/subject/38521379/</link>
-    <guid isPermaLink="false">h:af7ebc449dd17526</guid>
-    <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[阿莉·拉塞尔·霍克希尔德 · 生活·读书·新知三联书店 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>月相书</title>
-    <link>https://book.douban.com/subject/38923692/</link>
-    <guid isPermaLink="false">h:d6334aa115a348d5</guid>
-    <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[包慧怡 · 上海文艺出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>寒山之上：一位唐代隐士的诗与觉悟之境</title>
-    <link>https://book.douban.com/subject/38540719/</link>
-    <guid isPermaLink="false">h:d1fc7e63c8a3a5fe</guid>
-    <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[罗吉伟 · 东方出版中心 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>居无定所者日记</title>
-    <link>https://book.douban.com/subject/38589691/</link>
-    <guid isPermaLink="false">h:a54db7709d10f678</guid>
-    <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[马克·奥热 · 四川人民出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>无暇赴死</title>
-    <link>https://book.douban.com/subject/38469221/</link>
-    <guid isPermaLink="false">h:a46dbbf249e71d35</guid>
-    <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[核融炉 · 译林出版社 · 2026-09-01]]></description>
-  </item>
-  <item>
-    <title>某种物质的爱</title>
-    <link>https://book.douban.com/subject/38238934/</link>
-    <guid isPermaLink="false">h:42fd549ce5ae4dc4</guid>
-    <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[千先兰 · 广西师范大学出版社 · 2026-11-01]]></description>
   </item>
 </channel>
 </rss>

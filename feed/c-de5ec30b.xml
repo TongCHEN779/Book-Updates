@@ -4,7 +4,42 @@
   <title>New Books · 文学</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Mon, 30 Nov 2026 00:27:17 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 08:36:08 +0000</lastBuildDate>
+  <item>
+    <title>楚弓计划</title>
+    <link>https://book.douban.com/subject/37308184/</link>
+    <guid isPermaLink="false">h:b34fe5dd94b05eb7</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[马伯庸 · 上海文艺出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>失败：如何踉跄前行</title>
+    <link>https://book.douban.com/subject/38913518/</link>
+    <guid isPermaLink="false">h:54eb45e51def4a39</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[克拉罗 · 中信出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>螃蟹挥钳而来</title>
+    <link>https://book.douban.com/subject/38904204/</link>
+    <guid isPermaLink="false">h:2f023677125c2c15</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[杨雪菲 · 人民文学出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>洞</title>
+    <link>https://book.douban.com/subject/38561739/</link>
+    <guid isPermaLink="false">h:d9984ba87be3c030</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[片惠英 · 江苏凤凰文艺出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>假如比尔街可以作证</title>
+    <link>https://book.douban.com/subject/38582255/</link>
+    <guid isPermaLink="false">h:85a10514ac3fcc2f</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[詹姆斯·鲍德温 · 中信出版社 · 2026-10-01]]></description>
+  </item>
   <item>
     <title>江湖消亡史：过河卒</title>
     <link>https://book.douban.com/subject/38575716/</link>
@@ -319,41 +354,6 @@
     <guid isPermaLink="false">h:953c48ae6f3f2b8e</guid>
     <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[鲍里斯·帕斯捷尔纳克 · 广西师范大学出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>南风雾露</title>
-    <link>https://book.douban.com/subject/39027727/</link>
-    <guid isPermaLink="false">h:60d461d78dfbe43c</guid>
-    <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[林树京 · 作家出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>良知对抗暴力：卡斯泰利奥对抗加尔文</title>
-    <link>https://book.douban.com/subject/38521380/</link>
-    <guid isPermaLink="false">h:3f0570fa037b3319</guid>
-    <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[斯蒂芬·茨威格 · 生活·读书·新知三联书店 · 2026-09-01]]></description>
-  </item>
-  <item>
-    <title>漂浮</title>
-    <link>https://book.douban.com/subject/37488725/</link>
-    <guid isPermaLink="false">h:ac8737d20071f12e</guid>
-    <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[安妮·卡森 · 花城出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>她者：杜甫及唐代诗人的性别世界</title>
-    <link>https://book.douban.com/subject/38562852/</link>
-    <guid isPermaLink="false">h:ee1f6a626da2a633</guid>
-    <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[欧丽娟 · 北京大学出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>在河畔</title>
-    <link>https://book.douban.com/subject/38561740/</link>
-    <guid isPermaLink="false">h:a537ea8c4adf0cd1</guid>
-    <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[乔伊斯·卡罗尔·欧茨 · 北京联合出版公司 · 2026-10-01]]></description>
   </item>
 </channel>
 </rss>

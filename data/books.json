@@ -1,7 +1,266 @@
 {
- "updated": "2026-11-30T00:27:17+00:00",
- "count": 477,
+ "updated": "2026-12-01T08:36:08+00:00",
+ "count": 486,
  "books": [
+  {
+   "id": "h:b5fb0dbec7ec2991",
+   "title": "伟大的异乡人：福柯论文学与语言",
+   "subtitle": "",
+   "authors": [
+    "米歇尔·福柯"
+   ],
+   "publisher": "生活·读书·新知三联书店",
+   "categories": [],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35691962.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38446081/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [],
+    "publishers": [
+     "生活·读书·新知三联书店"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "h:f80f44f503335327",
+   "title": "烟火蒸腾：《金瓶梅》中的明代生活世界",
+   "subtitle": "",
+   "authors": [
+    "占芳"
+   ],
+   "publisher": "北京大学出版社",
+   "categories": [],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img2.doubanio.com/view/subject/s/public/s35682531.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/37532741/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [],
+    "publishers": [
+     "北京大学出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "h:50bd9ceedc4b2b4f",
+   "title": "狸猫幻形：日本大众文化中的“角色”",
+   "subtitle": "",
+   "authors": [
+    "荒木浩"
+   ],
+   "publisher": "北京大学出版社",
+   "categories": [],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35682120.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/39011439/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [],
+    "publishers": [
+     "北京大学出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "h:b34fe5dd94b05eb7",
+   "title": "楚弓计划",
+   "subtitle": "",
+   "authors": [
+    "马伯庸"
+   ],
+   "publisher": "上海文艺出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-12-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35731426.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/37308184/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "h:604118f4b503c8b5",
+   "title": "事物的力量",
+   "subtitle": "",
+   "authors": [
+    "西蒙娜·德·波伏瓦"
+   ],
+   "publisher": "上海译文出版社",
+   "categories": [],
+   "published": "2026-11-20",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35687967.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38671941/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [],
+    "publishers": [
+     "上海译文出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "h:54eb45e51def4a39",
+   "title": "失败：如何踉跄前行",
+   "subtitle": "",
+   "authors": [
+    "克拉罗"
+   ],
+   "publisher": "中信出版社",
+   "categories": [
+    "文学"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35704225.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38913518/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "中信出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "h:2f023677125c2c15",
+   "title": "螃蟹挥钳而来",
+   "subtitle": "",
+   "authors": [
+    "杨雪菲"
+   ],
+   "publisher": "人民文学出版社",
+   "categories": [
+    "文学"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35688848.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38904204/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "人民文学出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "h:d9984ba87be3c030",
+   "title": "洞",
+   "subtitle": "",
+   "authors": [
+    "片惠英"
+   ],
+   "publisher": "江苏凤凰文艺出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35726092.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38561739/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "h:85a10514ac3fcc2f",
+   "title": "假如比尔街可以作证",
+   "subtitle": "",
+   "authors": [
+    "詹姆斯·鲍德温"
+   ],
+   "publisher": "中信出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-10-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35690800.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38582255/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "中信出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-01"
+  },
   {
    "id": "isbn:9780262056014",
    "title": "Algorithms for Validation",
