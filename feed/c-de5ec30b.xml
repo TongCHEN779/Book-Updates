@@ -4,7 +4,42 @@
   <title>New Books · 文学</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Tue, 01 Dec 2026 08:36:08 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 15:11:42 +0000</lastBuildDate>
+  <item>
+    <title>兔子如履薄冰</title>
+    <link>https://book.douban.com/subject/38374438/</link>
+    <guid isPermaLink="false">h:4327a5d731abfe16</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[贵志祐介 · 新星出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>诗性的人：随笔与访谈</title>
+    <link>https://book.douban.com/subject/38189688/</link>
+    <guid isPermaLink="false">h:2d6b5874e798249c</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[丹尼洛·契斯 · 广东人民出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>赌徒</title>
+    <link>https://book.douban.com/subject/38589692/</link>
+    <guid isPermaLink="false">h:f94e1d7d7aa3a94e</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[陀思妥耶夫斯基 · 文汇出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>空港</title>
+    <link>https://book.douban.com/subject/38938150/</link>
+    <guid isPermaLink="false">h:f14ff7ccd351d5aa</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[张惠雯 · 山东文艺出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>壶中野史</title>
+    <link>https://book.douban.com/subject/38907949/</link>
+    <guid isPermaLink="false">h:6077712f7d3715de</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[丁芳林 · 湖南文艺出版社 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>楚弓计划</title>
     <link>https://book.douban.com/subject/37308184/</link>
@@ -319,41 +354,6 @@
     <guid isPermaLink="false">h:2546c7f6fa7c25e8</guid>
     <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[谢尔盖·多甫拉托夫 · 作家出版社 · 2026-09-01]]></description>
-  </item>
-  <item>
-    <title>到婚礼去</title>
-    <link>https://book.douban.com/subject/37415389/</link>
-    <guid isPermaLink="false">h:86016f0caf179267</guid>
-    <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[约翰·伯格 · 云南人民出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>The Disappearers</title>
-    <link>https://book.douban.com/subject/38422317/</link>
-    <guid isPermaLink="false">h:4aac618cda7946c0</guid>
-    <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[Marlon James · Riverhead Books · 2026-09-01]]></description>
-  </item>
-  <item>
-    <title>蘑菇梦谭</title>
-    <link>https://book.douban.com/subject/38552212/</link>
-    <guid isPermaLink="false">h:5105b4928d98afe0</guid>
-    <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[高原英理 · 新星出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>我们所见或似见的一切</title>
-    <link>https://book.douban.com/subject/38570609/</link>
-    <guid isPermaLink="false">h:783da7a0b608b15c</guid>
-    <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[刘宇昆 · 湖南文艺出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>日瓦戈医生</title>
-    <link>https://book.douban.com/subject/38414854/</link>
-    <guid isPermaLink="false">h:953c48ae6f3f2b8e</guid>
-    <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[鲍里斯·帕斯捷尔纳克 · 广西师范大学出版社 · 2026-10-01]]></description>
   </item>
 </channel>
 </rss>

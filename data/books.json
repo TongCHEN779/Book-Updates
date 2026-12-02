@@ -1,7 +1,152 @@
 {
- "updated": "2026-12-01T08:36:08+00:00",
- "count": 486,
+ "updated": "2026-12-02T15:11:42+00:00",
+ "count": 491,
  "books": [
+  {
+   "id": "h:4327a5d731abfe16",
+   "title": "兔子如履薄冰",
+   "subtitle": "",
+   "authors": [
+    "贵志祐介"
+   ],
+   "publisher": "新星出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-12-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35720549.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38374438/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "h:2d6b5874e798249c",
+   "title": "诗性的人：随笔与访谈",
+   "subtitle": "",
+   "authors": [
+    "丹尼洛·契斯"
+   ],
+   "publisher": "广东人民出版社",
+   "categories": [
+    "文学"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img2.doubanio.com/view/subject/s/public/s35704041.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38189688/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "h:f94e1d7d7aa3a94e",
+   "title": "赌徒",
+   "subtitle": "",
+   "authors": [
+    "陀思妥耶夫斯基"
+   ],
+   "publisher": "文汇出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35636993.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38589692/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "h:f14ff7ccd351d5aa",
+   "title": "空港",
+   "subtitle": "",
+   "authors": [
+    "张惠雯"
+   ],
+   "publisher": "山东文艺出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img2.doubanio.com/view/subject/s/public/s35727491.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38938150/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "h:6077712f7d3715de",
+   "title": "壶中野史",
+   "subtitle": "",
+   "authors": [
+    "丁芳林"
+   ],
+   "publisher": "湖南文艺出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35660309.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38907949/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-02"
+  },
   {
    "id": "h:b5fb0dbec7ec2991",
    "title": "伟大的异乡人：福柯论文学与语言",

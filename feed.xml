@@ -4,7 +4,42 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Tue, 01 Dec 2026 08:36:08 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 15:11:42 +0000</lastBuildDate>
+  <item>
+    <title>兔子如履薄冰</title>
+    <link>https://book.douban.com/subject/38374438/</link>
+    <guid isPermaLink="false">h:4327a5d731abfe16</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[贵志祐介 · 新星出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>诗性的人：随笔与访谈</title>
+    <link>https://book.douban.com/subject/38189688/</link>
+    <guid isPermaLink="false">h:2d6b5874e798249c</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[丹尼洛·契斯 · 广东人民出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>赌徒</title>
+    <link>https://book.douban.com/subject/38589692/</link>
+    <guid isPermaLink="false">h:f94e1d7d7aa3a94e</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[陀思妥耶夫斯基 · 文汇出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>空港</title>
+    <link>https://book.douban.com/subject/38938150/</link>
+    <guid isPermaLink="false">h:f14ff7ccd351d5aa</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[张惠雯 · 山东文艺出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>壶中野史</title>
+    <link>https://book.douban.com/subject/38907949/</link>
+    <guid isPermaLink="false">h:6077712f7d3715de</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[丁芳林 · 湖南文艺出版社 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>伟大的异乡人：福柯论文学与语言</title>
     <link>https://book.douban.com/subject/38446081/</link>
@@ -319,41 +354,6 @@
     <guid isPermaLink="false">isbn:9798234024794</guid>
     <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[Jacob Taylor · OMEGA DOMINION LLC · 2026-01-01]]></description>
-  </item>
-  <item>
-    <title>Words We Once Knew</title>
-    <link>https://openlibrary.org/works/OL45152485W</link>
-    <guid isPermaLink="false">isbn:9798995229902</guid>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[Jeff Gatlin · Laurelwood Press · 2026-01-01]]></description>
-  </item>
-  <item>
-    <title>Sacred Sound Meditation</title>
-    <link>https://openlibrary.org/works/OL45152765W</link>
-    <guid isPermaLink="false">isbn:9798903908554</guid>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[Michael Curzi · 36N9 GENETICS LLC · 2026-01-01]]></description>
-  </item>
-  <item>
-    <title>规划者：塑造新中国城市的大师们</title>
-    <link>https://book.douban.com/subject/39050836/</link>
-    <guid isPermaLink="false">h:080caabcd7422896</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[李浩 · 生活·读书·新知三联书店 · 2026-12-01]]></description>
-  </item>
-  <item>
-    <title>亲爱的朋友，亲爱的园丁：生活与园艺通信集</title>
-    <link>https://book.douban.com/subject/39019703/</link>
-    <guid isPermaLink="false">h:6ec719d89d3bb509</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[克里斯托弗·劳埃德 · 上海文艺出版社 · 2026-12-01]]></description>
-  </item>
-  <item>
-    <title>严密监视的列车</title>
-    <link>https://book.douban.com/subject/38608108/</link>
-    <guid isPermaLink="false">h:a98c11a2700a730f</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[博胡米尔·赫拉巴尔 · 广西师范大学出版社 · 2026-11-01]]></description>
   </item>
 </channel>
 </rss>
