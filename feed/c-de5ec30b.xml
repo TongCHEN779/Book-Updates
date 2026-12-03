@@ -4,7 +4,14 @@
   <title>New Books · 文学</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Wed, 02 Dec 2026 15:11:42 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 19:39:44 +0000</lastBuildDate>
+  <item>
+    <title>不完美母女</title>
+    <link>https://book.douban.com/subject/39007807/</link>
+    <guid isPermaLink="false">h:cad44002e2fdd21b</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[李书修 · 四川文艺出版社 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>兔子如履薄冰</title>
     <link>https://book.douban.com/subject/38374438/</link>
@@ -347,13 +354,6 @@
     <guid isPermaLink="false">h:92fc85c1b8e5828c</guid>
     <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[赵礼恩 · 国文出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>分支</title>
-    <link>https://book.douban.com/subject/38560074/</link>
-    <guid isPermaLink="false">h:2546c7f6fa7c25e8</guid>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[谢尔盖·多甫拉托夫 · 作家出版社 · 2026-09-01]]></description>
   </item>
 </channel>
 </rss>

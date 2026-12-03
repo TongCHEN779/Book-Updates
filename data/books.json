@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-02T15:11:42+00:00",
- "count": 491,
+ "updated": "2026-12-03T19:39:44+00:00",
+ "count": 493,
  "books": [
+  {
+   "id": "h:5a9c29e77da1fd00",
+   "title": "必须保卫现实：人工智能和数字世界威胁下的人类生存手册",
+   "subtitle": "",
+   "authors": [
+    "约阿希姆·鲍尔"
+   ],
+   "publisher": "上海译文出版社",
+   "categories": [],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35657065.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38676227/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [],
+    "publishers": [
+     "上海译文出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "h:cad44002e2fdd21b",
+   "title": "不完美母女",
+   "subtitle": "",
+   "authors": [
+    "李书修"
+   ],
+   "publisher": "四川文艺出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img2.doubanio.com/view/subject/s/public/s35674051.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/39007807/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-03"
+  },
   {
    "id": "h:4327a5d731abfe16",
    "title": "兔子如履薄冰",

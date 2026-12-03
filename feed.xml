@@ -4,7 +4,21 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Wed, 02 Dec 2026 15:11:42 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 19:39:44 +0000</lastBuildDate>
+  <item>
+    <title>必须保卫现实：人工智能和数字世界威胁下的人类生存手册</title>
+    <link>https://book.douban.com/subject/38676227/</link>
+    <guid isPermaLink="false">h:5a9c29e77da1fd00</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[约阿希姆·鲍尔 · 上海译文出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>不完美母女</title>
+    <link>https://book.douban.com/subject/39007807/</link>
+    <guid isPermaLink="false">h:cad44002e2fdd21b</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[李书修 · 四川文艺出版社 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>兔子如履薄冰</title>
     <link>https://book.douban.com/subject/38374438/</link>
@@ -340,20 +354,6 @@
     <guid isPermaLink="false">isbn:9798896281450</guid>
     <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[robert estell · Square Publishing · 2026-01-01]]></description>
-  </item>
-  <item>
-    <title>Coherence Universalism Physics</title>
-    <link>https://openlibrary.org/works/OL45152447W</link>
-    <guid isPermaLink="false">isbn:9781972429013</guid>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[Gaura Kisora Das Rader · Heaven Earth Foundation · 2026-01-01]]></description>
-  </item>
-  <item>
-    <title>Series 7</title>
-    <link>https://openlibrary.org/works/OL45152476W</link>
-    <guid isPermaLink="false">isbn:9798234024794</guid>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[Jacob Taylor · OMEGA DOMINION LLC · 2026-01-01]]></description>
   </item>
 </channel>
 </rss>
