@@ -1,7 +1,127 @@
 {
- "updated": "2026-12-03T19:39:44+00:00",
- "count": 493,
+ "updated": "2026-12-05T01:04:49+00:00",
+ "count": 497,
  "books": [
+  {
+   "id": "h:ae82d145da870bdc",
+   "title": "春醪集",
+   "subtitle": "",
+   "authors": [
+    "梁遇春"
+   ],
+   "publisher": "上海译文出版社",
+   "categories": [
+    "文学"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35665762.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38673149/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "上海译文出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "h:c587dd881c81f6a0",
+   "title": "在绳上",
+   "subtitle": "",
+   "authors": [
+    "特雷齐娅·莫拉"
+   ],
+   "publisher": "广西师范大学出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35693294.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38565012/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "h:31e37930c0937e1a",
+   "title": "未见坂",
+   "subtitle": "",
+   "authors": [
+    "堀江敏幸"
+   ],
+   "publisher": "湖南文艺出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35658637.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38212423/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "h:302b55b3df98bf91",
+   "title": "汉画像的世界：图像与谶纬美学",
+   "subtitle": "",
+   "authors": [
+    "朱存明 等"
+   ],
+   "publisher": "商务印书馆",
+   "categories": [
+    "艺术设计"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35725489.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/37502399/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "艺术"
+    ],
+    "publishers": [
+     "商务印书馆"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-05"
+  },
   {
    "id": "h:5a9c29e77da1fd00",
    "title": "必须保卫现实：人工智能和数字世界威胁下的人类生存手册",

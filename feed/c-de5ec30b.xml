@@ -4,7 +4,28 @@
   <title>New Books · 文学</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Thu, 03 Dec 2026 19:39:44 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 01:04:49 +0000</lastBuildDate>
+  <item>
+    <title>春醪集</title>
+    <link>https://book.douban.com/subject/38673149/</link>
+    <guid isPermaLink="false">h:ae82d145da870bdc</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[梁遇春 · 上海译文出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>在绳上</title>
+    <link>https://book.douban.com/subject/38565012/</link>
+    <guid isPermaLink="false">h:c587dd881c81f6a0</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[特雷齐娅·莫拉 · 广西师范大学出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>未见坂</title>
+    <link>https://book.douban.com/subject/38212423/</link>
+    <guid isPermaLink="false">h:31e37930c0937e1a</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[堀江敏幸 · 湖南文艺出版社 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>不完美母女</title>
     <link>https://book.douban.com/subject/39007807/</link>
@@ -333,27 +354,6 @@
     <guid isPermaLink="false">h:2f2ee1417d87c48c</guid>
     <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[陈耳東 · 北京联合出版公司 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>伍尔夫精选集</title>
-    <link>https://book.douban.com/subject/38590856/</link>
-    <guid isPermaLink="false">h:4060f245b0d7404f</guid>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[弗吉尼亚·伍尔夫 · 译林出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>我没有嘴，但我必须呐喊：哈兰·埃里森短篇精选集</title>
-    <link>https://book.douban.com/subject/38631097/</link>
-    <guid isPermaLink="false">h:621cdd8a88c4381a</guid>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[哈兰·埃里森 · 北京日报出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>生肉与石榴</title>
-    <link>https://book.douban.com/subject/38219661/</link>
-    <guid isPermaLink="false">h:92fc85c1b8e5828c</guid>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[赵礼恩 · 国文出版社 · 2026-10-01]]></description>
   </item>
 </channel>
 </rss>

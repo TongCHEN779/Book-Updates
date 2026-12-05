@@ -4,7 +4,35 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Thu, 03 Dec 2026 19:39:44 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 01:04:49 +0000</lastBuildDate>
+  <item>
+    <title>春醪集</title>
+    <link>https://book.douban.com/subject/38673149/</link>
+    <guid isPermaLink="false">h:ae82d145da870bdc</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[梁遇春 · 上海译文出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>在绳上</title>
+    <link>https://book.douban.com/subject/38565012/</link>
+    <guid isPermaLink="false">h:c587dd881c81f6a0</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[特雷齐娅·莫拉 · 广西师范大学出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>未见坂</title>
+    <link>https://book.douban.com/subject/38212423/</link>
+    <guid isPermaLink="false">h:31e37930c0937e1a</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[堀江敏幸 · 湖南文艺出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>汉画像的世界：图像与谶纬美学</title>
+    <link>https://book.douban.com/subject/37502399/</link>
+    <guid isPermaLink="false">h:302b55b3df98bf91</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[朱存明 等 · 商务印书馆 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>必须保卫现实：人工智能和数字世界威胁下的人类生存手册</title>
     <link>https://book.douban.com/subject/38676227/</link>
@@ -326,34 +354,6 @@
     <guid isPermaLink="false">h:75da54fcbc2b8c50</guid>
     <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[朱刚 · 生活·读书·新知三联书店 · 2026-12-01]]></description>
-  </item>
-  <item>
-    <title>华尔街两百年</title>
-    <link>https://book.douban.com/subject/38647957/</link>
-    <guid isPermaLink="false">h:8251b009c4b57c06</guid>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[查尔斯·R.盖斯特 · 上海译文出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>直言怪话（全4册）</title>
-    <link>https://book.douban.com/subject/38482701/</link>
-    <guid isPermaLink="false">h:5d0aa71049336b8e</guid>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[拟态 · 新星出版社 · 2026-09-01]]></description>
-  </item>
-  <item>
-    <title>Steven Mccaffrey Lloyd, Architect</title>
-    <link>https://openlibrary.org/works/OL45611617W</link>
-    <guid isPermaLink="false">isbn:9798898602161</guid>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[Steven Lloyd · Staten House · 2026-01-01]]></description>
-  </item>
-  <item>
-    <title>Florida Structural Carpentry Contractor Study Guide</title>
-    <link>https://openlibrary.org/works/OL45612463W</link>
-    <guid isPermaLink="false">isbn:9798896281450</guid>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[robert estell · Square Publishing · 2026-01-01]]></description>
   </item>
 </channel>
 </rss>
