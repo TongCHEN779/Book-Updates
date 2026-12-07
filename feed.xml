@@ -4,7 +4,14 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Sun, 06 Dec 2026 00:15:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 00:23:11 +0000</lastBuildDate>
+  <item>
+    <title>堂吉诃德：袖珍插图本</title>
+    <link>https://book.douban.com/subject/38990624/</link>
+    <guid isPermaLink="false">h:d96268e187cda4fe</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[塞万提斯 · 云南人民出版社 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>春醪集</title>
     <link>https://book.douban.com/subject/38673149/</link>
@@ -347,13 +354,6 @@
     <guid isPermaLink="false">isbn:9798990980525</guid>
     <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[Annette Goodfriend, DeWitt Cheng, Betty Ann Brown, Shana Nys Drambot · Netropolitan · 2026-01-01]]></description>
-  </item>
-  <item>
-    <title>本原与给予：列维纳斯、亨利与马里翁的激进现象学</title>
-    <link>https://book.douban.com/subject/38613929/</link>
-    <guid isPermaLink="false">h:75da54fcbc2b8c50</guid>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[朱刚 · 生活·读书·新知三联书店 · 2026-12-01]]></description>
   </item>
 </channel>
 </rss>

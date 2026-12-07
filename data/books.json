@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-06T00:15:00+00:00",
- "count": 497,
+ "updated": "2026-12-07T00:23:11+00:00",
+ "count": 498,
  "books": [
+  {
+   "id": "h:d96268e187cda4fe",
+   "title": "堂吉诃德：袖珍插图本",
+   "subtitle": "",
+   "authors": [
+    "塞万提斯"
+   ],
+   "publisher": "云南人民出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35726585.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38990624/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-07"
+  },
   {
    "id": "h:ae82d145da870bdc",
    "title": "春醪集",

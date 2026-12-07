@@ -4,7 +4,14 @@
   <title>New Books · 文学</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Sun, 06 Dec 2026 00:15:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 00:23:11 +0000</lastBuildDate>
+  <item>
+    <title>堂吉诃德：袖珍插图本</title>
+    <link>https://book.douban.com/subject/38990624/</link>
+    <guid isPermaLink="false">h:d96268e187cda4fe</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[塞万提斯 · 云南人民出版社 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>春醪集</title>
     <link>https://book.douban.com/subject/38673149/</link>
@@ -347,13 +354,6 @@
     <guid isPermaLink="false">h:95b3ea907bb198e0</guid>
     <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[谢尔盖·多甫拉托夫 · 作家出版社 · 2026-09-01]]></description>
-  </item>
-  <item>
-    <title>姆嬷祝你一切好</title>
-    <link>https://book.douban.com/subject/38938842/</link>
-    <guid isPermaLink="false">h:2f2ee1417d87c48c</guid>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[陈耳東 · 北京联合出版公司 · 2026-11-01]]></description>
   </item>
 </channel>
 </rss>
