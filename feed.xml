@@ -4,7 +4,21 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Tue, 08 Dec 2026 06:09:05 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 03:49:57 +0000</lastBuildDate>
+  <item>
+    <title>布鲁特斯的心脏</title>
+    <link>https://book.douban.com/subject/37507463/</link>
+    <guid isPermaLink="false">h:6611f2a915ac7de1</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[东野圭吾 · 南海出版公司 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>激进正统派</title>
+    <link>https://book.douban.com/subject/38571724/</link>
+    <guid isPermaLink="false">h:1071358aab3f47ef</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[约翰·米尔班克 · 生活·读书·新知三联书店 · 2026-10-01]]></description>
+  </item>
   <item>
     <title>我之小史：一位清末民初徽州商民的日常生活与精神世界</title>
     <link>https://book.douban.com/subject/39078347/</link>
@@ -340,20 +354,6 @@
     <guid isPermaLink="false">isbn:9798348028930</guid>
     <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[Zelda Wagner · Lerner Publishing Group · 2026-01-01]]></description>
-  </item>
-  <item>
-    <title>Explora Los Hábitats Del Bosque con Archibaldo (Explore Forest Habitats with Grover)</title>
-    <link>https://openlibrary.org/works/OL45150957W</link>
-    <guid isPermaLink="false">isbn:9798765690284</guid>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[Charlotte Reed · Lerner Publishing Group · 2026-01-01]]></description>
-  </item>
-  <item>
-    <title>中国美术与朝代时间</title>
-    <link>https://book.douban.com/subject/38522006/</link>
-    <guid isPermaLink="false">h:b802b1e6b7929307</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[巫鸿 · 生活·读书·新知三联书店 · 2026-12-01]]></description>
   </item>
 </channel>
 </rss>

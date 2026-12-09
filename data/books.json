@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-08T06:09:05+00:00",
- "count": 507,
+ "updated": "2026-12-09T03:49:57+00:00",
+ "count": 509,
  "books": [
+  {
+   "id": "h:6611f2a915ac7de1",
+   "title": "布鲁特斯的心脏",
+   "subtitle": "",
+   "authors": [
+    "东野圭吾"
+   ],
+   "publisher": "南海出版公司",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img2.doubanio.com/view/subject/s/public/s35695191.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/37507463/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "h:1071358aab3f47ef",
+   "title": "激进正统派",
+   "subtitle": "",
+   "authors": [
+    "约翰·米尔班克"
+   ],
+   "publisher": "生活·读书·新知三联书店",
+   "categories": [],
+   "published": "2026-10-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35718423.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38571724/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [],
+    "publishers": [
+     "生活·读书·新知三联书店"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-09"
+  },
   {
    "id": "h:bd8bd4180691d0f7",
    "title": "我之小史：一位清末民初徽州商民的日常生活与精神世界",

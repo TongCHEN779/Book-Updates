@@ -4,7 +4,14 @@
   <title>New Books · 文学</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Tue, 08 Dec 2026 06:09:05 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 03:49:57 +0000</lastBuildDate>
+  <item>
+    <title>布鲁特斯的心脏</title>
+    <link>https://book.douban.com/subject/37507463/</link>
+    <guid isPermaLink="false">h:6611f2a915ac7de1</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[东野圭吾 · 南海出版公司 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>我之小史：一位清末民初徽州商民的日常生活与精神世界</title>
     <link>https://book.douban.com/subject/39078347/</link>
@@ -347,13 +354,6 @@
     <guid isPermaLink="false">h:adbd1527aa14257d</guid>
     <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[吕迪格·萨弗兰斯基 · 广西师范大学出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>追忆往还录：普鲁斯特、纪德通信集</title>
-    <link>https://book.douban.com/subject/38651057/</link>
-    <guid isPermaLink="false">h:1d7b9f0d4a248069</guid>
-    <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[马塞尔·普鲁斯特 · 四川文艺出版社 · 2026-10-01]]></description>
   </item>
 </channel>
 </rss>
