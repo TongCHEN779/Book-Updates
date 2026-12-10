@@ -4,7 +4,98 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Wed, 09 Dec 2026 03:49:57 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 07:43:01 +0000</lastBuildDate>
+  <item>
+    <title>雪茫危机</title>
+    <link>https://book.douban.com/subject/37564967/</link>
+    <guid isPermaLink="false">h:2cf1af8a0e1d5b3b</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[真保裕一 · 北京时代华文书局 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>烈火洪流：朱鹭号三部曲（第三部）</title>
+    <link>https://book.douban.com/subject/38598240/</link>
+    <guid isPermaLink="false">h:f9000cc06d73d9af</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[阿米塔夫·高希 · 浙江文艺出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>分裂矩阵</title>
+    <link>https://book.douban.com/subject/38676734/</link>
+    <guid isPermaLink="false">h:444bc34c1561b062</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[布鲁斯·斯特林 · 漓江出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>带孔F的初恋祭</title>
+    <link>https://book.douban.com/subject/38593545/</link>
+    <guid isPermaLink="false">h:76c6ca6b46045f78</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[多和田叶子 · 广西师范大学出版社 · 2026-12-15]]></description>
+  </item>
+  <item>
+    <title>过平原</title>
+    <link>https://book.douban.com/subject/39011892/</link>
+    <guid isPermaLink="false">h:a5c1fcf6aaca4aeb</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[孙一圣 · 广西师范大学出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>风景与风景</title>
+    <link>https://book.douban.com/subject/38910309/</link>
+    <guid isPermaLink="false">h:34e791e819f08e69</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[杰拉尔德·穆南 · 中国工人出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>现实的社会建构：知识社会学论纲</title>
+    <link>https://book.douban.com/subject/38381126/</link>
+    <guid isPermaLink="false">h:76a3ebf58933e327</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[彼得·伯格 · 北京大学出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>十种卡夫卡</title>
+    <link>https://book.douban.com/subject/38910525/</link>
+    <guid isPermaLink="false">h:887614ee7a105397</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[马伊亚·赫鲁什卡 · 上海文艺出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>世界的心已是一团不灭的火：罗马尼亚当代抒情诗选</title>
+    <link>https://book.douban.com/subject/38995327/</link>
+    <guid isPermaLink="false">h:72cfafdec9a9a9f6</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[卢齐安·布拉加 等 · 花城出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>我失去了后山</title>
+    <link>https://book.douban.com/subject/38540780/</link>
+    <guid isPermaLink="false">h:8156a5354724d42e</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[朴婉绪 · 上海书店出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>白鲸：插图口袋本</title>
+    <link>https://book.douban.com/subject/38540656/</link>
+    <guid isPermaLink="false">h:76dde0c5719eb423</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[赫尔曼·梅尔维尔 · 湖南文艺出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>阿耆尼</title>
+    <link>https://book.douban.com/subject/37562584/</link>
+    <guid isPermaLink="false">h:1321f1580ce4d141</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[张玲玲 · 中国工人出版社 · 2026-10-01]]></description>
+  </item>
+  <item>
+    <title>异度旅社</title>
+    <link>https://book.douban.com/subject/38370130/</link>
+    <guid isPermaLink="false">h:6ba578497f949ed8</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[远瞳 · 新世纪出版社 · 2026-10-01]]></description>
+  </item>
   <item>
     <title>布鲁特斯的心脏</title>
     <link>https://book.douban.com/subject/37507463/</link>
@@ -263,97 +354,6 @@
     <guid isPermaLink="false">h:ae4d1e337172292b</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[梁址允 · 新星出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>下午最后的草坪</title>
-    <link>https://book.douban.com/subject/38228635/</link>
-    <guid isPermaLink="false">h:7fa130d976a3a283</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[村上春树 · 上海译文出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>中等偏上的脸</title>
-    <link>https://book.douban.com/subject/38936012/</link>
-    <guid isPermaLink="false">h:2952884372a7ef67</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[洗奶娃 · 上海人民出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>名探偵のはらわた</title>
-    <link>https://book.douban.com/subject/35146075/</link>
-    <guid isPermaLink="false">h:949bd04d9164809c</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[白井智之 · 新潮社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>艺术重要：海德格尔《艺术作品的本源》评注</title>
-    <link>https://book.douban.com/subject/38546500/</link>
-    <guid isPermaLink="false">h:f0eadd6bd9c17d94</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[卡斯滕·哈里斯 · 上海人民出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>腓尼基人：古代世界的紫色帝国</title>
-    <link>https://book.douban.com/subject/38500096/</link>
-    <guid isPermaLink="false">h:eb6399b14e9408e6</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[格哈德·赫尔姆 · 商务印书馆 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>吉陵春秋</title>
-    <link>https://book.douban.com/subject/38362466/</link>
-    <guid isPermaLink="false">h:3b88c027c409e06c</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[李永平 · 重庆出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>Coffee and Jesus</title>
-    <link>https://openlibrary.org/works/OL45151112W</link>
-    <guid isPermaLink="false">isbn:9798891512528</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[Jean Fischer · Barbour Publishing, Incorporated · 2026-01-01]]></description>
-  </item>
-  <item>
-    <title>Contemplative Study of the Mind, Emotions, and Body</title>
-    <link>https://openlibrary.org/works/OL45152790W</link>
-    <guid isPermaLink="false">isbn:9798888909348</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[Krzysztof T. Konecki · Haymarket Books · 2026-01-01]]></description>
-  </item>
-  <item>
-    <title>Selah</title>
-    <link>https://openlibrary.org/works/OL45152896W</link>
-    <guid isPermaLink="false">isbn:9798999248510</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[Human Nature · INFJ Press · 2026-01-01]]></description>
-  </item>
-  <item>
-    <title>Fall of Truth : Book I</title>
-    <link>https://openlibrary.org/works/OL45152922W</link>
-    <guid isPermaLink="false">isbn:9798990664463</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[Mark Horacek · Mark J Horacek · 2026-01-01]]></description>
-  </item>
-  <item>
-    <title>Jokes Make Doctrine</title>
-    <link>https://openlibrary.org/works/OL46545661W</link>
-    <guid isPermaLink="false">isbn:9798144406376</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[Solana Anima Delamor, Trinity Augustine Delamor, Lucian Emberhold Delamor · Delamor Press · 2026-01-01]]></description>
-  </item>
-  <item>
-    <title>人类考察箴言录</title>
-    <link>https://book.douban.com/subject/38685810/</link>
-    <guid isPermaLink="false">h:ab0740cd49a5e6cf</guid>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[弗朗索瓦·德·拉罗什富科 · 岳麓书社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>Explore Ancient Egypt</title>
-    <link>https://openlibrary.org/works/OL45150950W</link>
-    <guid isPermaLink="false">isbn:9798348028930</guid>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[Zelda Wagner · Lerner Publishing Group · 2026-01-01]]></description>
   </item>
 </channel>
 </rss>

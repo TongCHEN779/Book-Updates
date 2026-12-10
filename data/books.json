@@ -1,7 +1,382 @@
 {
- "updated": "2026-12-09T03:49:57+00:00",
- "count": 509,
+ "updated": "2026-12-10T07:43:01+00:00",
+ "count": 522,
  "books": [
+  {
+   "id": "h:2cf1af8a0e1d5b3b",
+   "title": "雪茫危机",
+   "subtitle": "",
+   "authors": [
+    "真保裕一"
+   ],
+   "publisher": "北京时代华文书局",
+   "categories": [
+    "小说"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35658458.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/37564967/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h:f9000cc06d73d9af",
+   "title": "烈火洪流：朱鹭号三部曲（第三部）",
+   "subtitle": "",
+   "authors": [
+    "阿米塔夫·高希"
+   ],
+   "publisher": "浙江文艺出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35707556.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38598240/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h:444bc34c1561b062",
+   "title": "分裂矩阵",
+   "subtitle": "",
+   "authors": [
+    "布鲁斯·斯特林"
+   ],
+   "publisher": "漓江出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35728032.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38676734/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h:76c6ca6b46045f78",
+   "title": "带孔F的初恋祭",
+   "subtitle": "",
+   "authors": [
+    "多和田叶子"
+   ],
+   "publisher": "广西师范大学出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-12-15",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35749809.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38593545/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h:a5c1fcf6aaca4aeb",
+   "title": "过平原",
+   "subtitle": "",
+   "authors": [
+    "孙一圣"
+   ],
+   "publisher": "广西师范大学出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-12-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35739948.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/39011892/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h:34e791e819f08e69",
+   "title": "风景与风景",
+   "subtitle": "",
+   "authors": [
+    "杰拉尔德·穆南"
+   ],
+   "publisher": "中国工人出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-12-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35730246.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38910309/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h:76a3ebf58933e327",
+   "title": "现实的社会建构：知识社会学论纲",
+   "subtitle": "",
+   "authors": [
+    "彼得·伯格"
+   ],
+   "publisher": "北京大学出版社",
+   "categories": [],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35753618.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38381126/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [],
+    "publishers": [
+     "北京大学出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h:887614ee7a105397",
+   "title": "十种卡夫卡",
+   "subtitle": "",
+   "authors": [
+    "马伊亚·赫鲁什卡"
+   ],
+   "publisher": "上海文艺出版社",
+   "categories": [
+    "文学"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35670336.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38910525/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h:72cfafdec9a9a9f6",
+   "title": "世界的心已是一团不灭的火：罗马尼亚当代抒情诗选",
+   "subtitle": "",
+   "authors": [
+    "卢齐安·布拉加 等"
+   ],
+   "publisher": "花城出版社",
+   "categories": [
+    "文学"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35674097.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38995327/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h:8156a5354724d42e",
+   "title": "我失去了后山",
+   "subtitle": "",
+   "authors": [
+    "朴婉绪"
+   ],
+   "publisher": "上海书店出版社",
+   "categories": [
+    "文学"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35720670.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38540780/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h:76dde0c5719eb423",
+   "title": "白鲸：插图口袋本",
+   "subtitle": "",
+   "authors": [
+    "赫尔曼·梅尔维尔"
+   ],
+   "publisher": "湖南文艺出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35753542.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38540656/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h:1321f1580ce4d141",
+   "title": "阿耆尼",
+   "subtitle": "",
+   "authors": [
+    "张玲玲"
+   ],
+   "publisher": "中国工人出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-10-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35634147.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/37562584/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h:6ba578497f949ed8",
+   "title": "异度旅社",
+   "subtitle": "",
+   "authors": [
+    "远瞳"
+   ],
+   "publisher": "新世纪出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-10-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35669145.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38370130/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-10"
+  },
   {
    "id": "h:6611f2a915ac7de1",
    "title": "布鲁特斯的心脏",
