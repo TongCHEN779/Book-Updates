@@ -4,7 +4,56 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Thu, 10 Dec 2026 07:43:01 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 09:18:28 +0000</lastBuildDate>
+  <item>
+    <title>魔法使いの構想形而 -Witch on the Holy Night complete material-</title>
+    <link>https://openlibrary.org/works/OL47035815W</link>
+    <guid isPermaLink="false">isbn:9784041177334</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[Type-Moon · KADOKAWA · 2027-03-31]]></description>
+  </item>
+  <item>
+    <title>余下的，便是我的余生</title>
+    <link>https://book.douban.com/subject/38591488/</link>
+    <guid isPermaLink="false">h:f2d37c3d37475e51</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[亚历山大·黑蒙 · 上海人民出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>彼岸过后</title>
+    <link>https://book.douban.com/subject/38990623/</link>
+    <guid isPermaLink="false">h:18206ce7f4c58869</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[夏目漱石 · 湖南文艺出版社 · 2026-11-15]]></description>
+  </item>
+  <item>
+    <title>鼻腚诗社：万松浦·山海同文丛书</title>
+    <link>https://book.douban.com/subject/38938149/</link>
+    <guid isPermaLink="false">h:78c9476be5005aa0</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[袁劲梅 · 山东文艺出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>Epsilon 並非零</title>
+    <link>https://book.douban.com/subject/39014948/</link>
+    <guid isPermaLink="false">h:8f81a57126b53206</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[黃碧雲 · 天地圖書有限公司 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>胡狼嗥叫的地方</title>
+    <link>https://book.douban.com/subject/38561908/</link>
+    <guid isPermaLink="false">h:db3fcb1107c0f90b</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[阿摩司·奥兹 · 人民文学出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>马格利特的思想实验室</title>
+    <link>https://book.douban.com/subject/38993261/</link>
+    <guid isPermaLink="false">h:12e0191bf33846a7</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[〔比利时〕格扎维埃·卡诺纳 · 四川美术出版社 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>雪茫危机</title>
     <link>https://book.douban.com/subject/37564967/</link>
@@ -305,55 +354,6 @@
     <guid isPermaLink="false">h:2f023677125c2c15</guid>
     <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[杨雪菲 · 人民文学出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>洞</title>
-    <link>https://book.douban.com/subject/38561739/</link>
-    <guid isPermaLink="false">h:d9984ba87be3c030</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[片惠英 · 江苏凤凰文艺出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>假如比尔街可以作证</title>
-    <link>https://book.douban.com/subject/38582255/</link>
-    <guid isPermaLink="false">h:85a10514ac3fcc2f</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[詹姆斯·鲍德温 · 中信出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>Algorithms for Validation</title>
-    <link>https://openlibrary.org/works/OL46595334W</link>
-    <guid isPermaLink="false">isbn:9780262056014</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[Mykel J. Kochenderfer, Sydney M. Katz, Anthony L. Corso, Robert J. Moss · The MIT Press · 2026-11-17]]></description>
-  </item>
-  <item>
-    <title>江湖消亡史：过河卒</title>
-    <link>https://book.douban.com/subject/38575716/</link>
-    <guid isPermaLink="false">h:d4fae7ce6126113f</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[慕容无言 · 北京联合出版公司 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>浮生若梦：沈复和他的美学世界：沈复和他的美学世界</title>
-    <link>https://book.douban.com/subject/38672682/</link>
-    <guid isPermaLink="false">h:914d0f560001fcfb</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[刘晗 · 广西师范大学出版社 · 2026-09-01]]></description>
-  </item>
-  <item>
-    <title>The New SEO Playbook for Digital Journalists</title>
-    <link>https://openlibrary.org/works/OL46591595W</link>
-    <guid isPermaLink="false">isbn:9798344152608</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[Jerry Doby · Doby, LLC · 2026-04-23]]></description>
-  </item>
-  <item>
-    <title>被偷走的树</title>
-    <link>https://book.douban.com/subject/38627394/</link>
-    <guid isPermaLink="false">h:ae4d1e337172292b</guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[梁址允 · 新星出版社 · 2026-11-01]]></description>
   </item>
 </channel>
 </rss>

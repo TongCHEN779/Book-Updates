@@ -1,7 +1,217 @@
 {
- "updated": "2026-12-10T07:43:01+00:00",
- "count": 522,
+ "updated": "2026-12-11T09:18:28+00:00",
+ "count": 529,
  "books": [
+  {
+   "id": "isbn:9784041177334",
+   "title": "魔法使いの構想形而 -Witch on the Holy Night complete material-",
+   "subtitle": "",
+   "authors": [
+    "Type-Moon"
+   ],
+   "publisher": "KADOKAWA",
+   "categories": [
+    "Artbook",
+    "Art",
+    "Witches",
+    "Magic",
+    "Media Tie-In",
+    "Visual Novel"
+   ],
+   "published": "2027-03-31",
+   "isbn13": "9784041177334",
+   "cover": "https://covers.openlibrary.org/b/id/15675371-M.jpg",
+   "description": "",
+   "language": "jpn",
+   "url": "https://openlibrary.org/works/OL47035815W",
+   "sources": [
+    "open_library"
+   ],
+   "matched": {
+    "categories": [
+     "art"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "h:f2d37c3d37475e51",
+   "title": "余下的，便是我的余生",
+   "subtitle": "",
+   "authors": [
+    "亚历山大·黑蒙"
+   ],
+   "publisher": "上海人民出版社",
+   "categories": [
+    "文学"
+   ],
+   "published": "2026-12-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35715947.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38591488/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "h:18206ce7f4c58869",
+   "title": "彼岸过后",
+   "subtitle": "",
+   "authors": [
+    "夏目漱石"
+   ],
+   "publisher": "湖南文艺出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-15",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35676254.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38990623/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "h:78c9476be5005aa0",
+   "title": "鼻腚诗社：万松浦·山海同文丛书",
+   "subtitle": "",
+   "authors": [
+    "袁劲梅"
+   ],
+   "publisher": "山东文艺出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35727492.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38938149/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "h:8f81a57126b53206",
+   "title": "Epsilon 並非零",
+   "subtitle": "",
+   "authors": [
+    "黃碧雲"
+   ],
+   "publisher": "天地圖書有限公司",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35679088.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/39014948/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "h:db3fcb1107c0f90b",
+   "title": "胡狼嗥叫的地方",
+   "subtitle": "",
+   "authors": [
+    "阿摩司·奥兹"
+   ],
+   "publisher": "人民文学出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35581742.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38561908/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "人民文学出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "h:12e0191bf33846a7",
+   "title": "马格利特的思想实验室",
+   "subtitle": "",
+   "authors": [
+    "〔比利时〕格扎维埃·卡诺纳"
+   ],
+   "publisher": "四川美术出版社",
+   "categories": [
+    "艺术设计"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35669215.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38993261/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "艺术"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-11"
+  },
   {
    "id": "h:2cf1af8a0e1d5b3b",
    "title": "雪茫危机",

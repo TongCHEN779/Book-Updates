@@ -4,7 +4,42 @@
   <title>New Books · 文学</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Thu, 10 Dec 2026 07:43:01 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 09:18:28 +0000</lastBuildDate>
+  <item>
+    <title>余下的，便是我的余生</title>
+    <link>https://book.douban.com/subject/38591488/</link>
+    <guid isPermaLink="false">h:f2d37c3d37475e51</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[亚历山大·黑蒙 · 上海人民出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>彼岸过后</title>
+    <link>https://book.douban.com/subject/38990623/</link>
+    <guid isPermaLink="false">h:18206ce7f4c58869</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[夏目漱石 · 湖南文艺出版社 · 2026-11-15]]></description>
+  </item>
+  <item>
+    <title>鼻腚诗社：万松浦·山海同文丛书</title>
+    <link>https://book.douban.com/subject/38938149/</link>
+    <guid isPermaLink="false">h:78c9476be5005aa0</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[袁劲梅 · 山东文艺出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>Epsilon 並非零</title>
+    <link>https://book.douban.com/subject/39014948/</link>
+    <guid isPermaLink="false">h:8f81a57126b53206</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[黃碧雲 · 天地圖書有限公司 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>胡狼嗥叫的地方</title>
+    <link>https://book.douban.com/subject/38561908/</link>
+    <guid isPermaLink="false">h:db3fcb1107c0f90b</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[阿摩司·奥兹 · 人民文学出版社 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>雪茫危机</title>
     <link>https://book.douban.com/subject/37564967/</link>
@@ -319,41 +354,6 @@
     <guid isPermaLink="false">h:39ba1156ce9a0616</guid>
     <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[W. B.叶芝 · 上海译文出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>贝琳达的玫瑰花</title>
-    <link>https://book.douban.com/subject/38923787/</link>
-    <guid isPermaLink="false">h:ee4f7a7c40c6f7c4</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[伊塔洛·卡尔维诺 编著 · 中国中福会出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>浊污之杯</title>
-    <link>https://book.douban.com/subject/38460768/</link>
-    <guid isPermaLink="false">h:7ee59313cbe1623a</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[罗柏·杰克森·班奈特 · 天地出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>直言怪话（全4册）</title>
-    <link>https://book.douban.com/subject/38482701/</link>
-    <guid isPermaLink="false">h:5d0aa71049336b8e</guid>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[拟态 · 新星出版社 · 2026-09-01]]></description>
-  </item>
-  <item>
-    <title>亲爱的朋友，亲爱的园丁：生活与园艺通信集</title>
-    <link>https://book.douban.com/subject/39019703/</link>
-    <guid isPermaLink="false">h:6ec719d89d3bb509</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[克里斯托弗·劳埃德 · 上海文艺出版社 · 2026-12-01]]></description>
-  </item>
-  <item>
-    <title>严密监视的列车</title>
-    <link>https://book.douban.com/subject/38608108/</link>
-    <guid isPermaLink="false">h:a98c11a2700a730f</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[博胡米尔·赫拉巴尔 · 广西师范大学出版社 · 2026-11-01]]></description>
   </item>
 </channel>
 </rss>
