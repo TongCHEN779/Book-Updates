@@ -4,7 +4,21 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Fri, 11 Dec 2026 09:18:28 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 09:45:37 +0000</lastBuildDate>
+  <item>
+    <title>不适之地</title>
+    <link>https://book.douban.com/subject/38560468/</link>
+    <guid isPermaLink="false">h:eb1bfb3be88e384d</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[裘帕·拉希莉 · 浙江文艺出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>世上的那些美好</title>
+    <link>https://book.douban.com/subject/38213821/</link>
+    <guid isPermaLink="false">h:9deb75a3ae1eb80d</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[朴婉绪 · 上海书店出版社 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>魔法使いの構想形而 -Witch on the Holy Night complete material-</title>
     <link>https://openlibrary.org/works/OL47035815W</link>
@@ -340,20 +354,6 @@
     <guid isPermaLink="false">h:604118f4b503c8b5</guid>
     <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[西蒙娜·德·波伏瓦 · 上海译文出版社 · 2026-11-20]]></description>
-  </item>
-  <item>
-    <title>失败：如何踉跄前行</title>
-    <link>https://book.douban.com/subject/38913518/</link>
-    <guid isPermaLink="false">h:54eb45e51def4a39</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[克拉罗 · 中信出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>螃蟹挥钳而来</title>
-    <link>https://book.douban.com/subject/38904204/</link>
-    <guid isPermaLink="false">h:2f023677125c2c15</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[杨雪菲 · 人民文学出版社 · 2026-11-01]]></description>
   </item>
 </channel>
 </rss>

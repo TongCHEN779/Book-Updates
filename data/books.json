@@ -1,7 +1,65 @@
 {
- "updated": "2026-12-11T09:18:28+00:00",
- "count": 529,
+ "updated": "2026-12-12T09:45:37+00:00",
+ "count": 531,
  "books": [
+  {
+   "id": "h:eb1bfb3be88e384d",
+   "title": "不适之地",
+   "subtitle": "",
+   "authors": [
+    "裘帕·拉希莉"
+   ],
+   "publisher": "浙江文艺出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-12-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35703375.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38560468/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "h:9deb75a3ae1eb80d",
+   "title": "世上的那些美好",
+   "subtitle": "",
+   "authors": [
+    "朴婉绪"
+   ],
+   "publisher": "上海书店出版社",
+   "categories": [
+    "文学"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35714079.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38213821/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-12"
+  },
   {
    "id": "isbn:9784041177334",
    "title": "魔法使いの構想形而 -Witch on the Holy Night complete material-",
