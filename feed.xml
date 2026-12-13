@@ -4,7 +4,28 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Sat, 12 Dec 2026 09:45:37 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 07:38:11 +0000</lastBuildDate>
+  <item>
+    <title>心物件</title>
+    <link>https://book.douban.com/subject/38676732/</link>
+    <guid isPermaLink="false">h:d6134aacc52dae9b</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[孙哲 · 上海译文出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>发现与推理：考古队长亲历记</title>
+    <link>https://book.douban.com/subject/38615290/</link>
+    <guid isPermaLink="false">h:fec7f08d4c678cf1</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[许宏 · 生活·读书·新知三联书店 · 2026-10-01]]></description>
+  </item>
+  <item>
+    <title>North Stars of Emancipation</title>
+    <link>https://openlibrary.org/works/OL47125482W</link>
+    <guid isPermaLink="false">isbn:9780262053280</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[Antonio Roman-Alcalá · The MIT Press · 2026-07-14]]></description>
+  </item>
   <item>
     <title>不适之地</title>
     <link>https://book.douban.com/subject/38560468/</link>
@@ -333,27 +354,6 @@
     <guid isPermaLink="false">h:f80f44f503335327</guid>
     <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[占芳 · 北京大学出版社 · 2027-01-01]]></description>
-  </item>
-  <item>
-    <title>狸猫幻形：日本大众文化中的“角色”</title>
-    <link>https://book.douban.com/subject/39011439/</link>
-    <guid isPermaLink="false">h:50bd9ceedc4b2b4f</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[荒木浩 · 北京大学出版社 · 2027-01-01]]></description>
-  </item>
-  <item>
-    <title>楚弓计划</title>
-    <link>https://book.douban.com/subject/37308184/</link>
-    <guid isPermaLink="false">h:b34fe5dd94b05eb7</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[马伯庸 · 上海文艺出版社 · 2026-12-01]]></description>
-  </item>
-  <item>
-    <title>事物的力量</title>
-    <link>https://book.douban.com/subject/38671941/</link>
-    <guid isPermaLink="false">h:604118f4b503c8b5</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[西蒙娜·德·波伏瓦 · 上海译文出版社 · 2026-11-20]]></description>
   </item>
 </channel>
 </rss>

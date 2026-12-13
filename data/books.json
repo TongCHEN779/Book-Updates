@@ -1,7 +1,96 @@
 {
- "updated": "2026-12-12T09:45:37+00:00",
- "count": 531,
+ "updated": "2026-12-13T07:38:11+00:00",
+ "count": 534,
  "books": [
+  {
+   "id": "h:d6134aacc52dae9b",
+   "title": "心物件",
+   "subtitle": "",
+   "authors": [
+    "孙哲"
+   ],
+   "publisher": "上海译文出版社",
+   "categories": [],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35692127.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38676732/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [],
+    "publishers": [
+     "上海译文出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "h:fec7f08d4c678cf1",
+   "title": "发现与推理：考古队长亲历记",
+   "subtitle": "",
+   "authors": [
+    "许宏"
+   ],
+   "publisher": "生活·读书·新知三联书店",
+   "categories": [],
+   "published": "2026-10-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35656884.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38615290/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [],
+    "publishers": [
+     "生活·读书·新知三联书店"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "isbn:9780262053280",
+   "title": "North Stars of Emancipation",
+   "subtitle": "",
+   "authors": [
+    "Antonio Roman-Alcalá"
+   ],
+   "publisher": "The MIT Press",
+   "categories": [
+    "Food sovereignty",
+    "Food justice",
+    "Social movements",
+    "Alternative agriculture",
+    "Racism",
+    "Political science",
+    "California"
+   ],
+   "published": "2026-07-14",
+   "isbn13": "9780262053280",
+   "cover": "https://covers.openlibrary.org/b/id/15768118-M.jpg",
+   "description": "",
+   "language": "eng",
+   "url": "https://openlibrary.org/works/OL47125482W",
+   "sources": [
+    "open_library"
+   ],
+   "matched": {
+    "categories": [],
+    "publishers": [
+     "MIT Press"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-13"
+  },
   {
    "id": "h:eb1bfb3be88e384d",
    "title": "不适之地",
