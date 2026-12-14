@@ -1,7 +1,334 @@
 {
- "updated": "2026-12-13T07:38:11+00:00",
- "count": 534,
+ "updated": "2026-12-14T08:02:54+00:00",
+ "count": 545,
  "books": [
+  {
+   "id": "isbn:9786597663415",
+   "title": "Esopo fabuloso",
+   "subtitle": "Fábulas da selva digital",
+   "authors": [
+    "Daniel Kondo",
+    "Adriana Fernandes"
+   ],
+   "publisher": "Escarlate",
+   "categories": [
+    "Fables",
+    "Children’s literature",
+    "Social media",
+    "Technology",
+    "Animals"
+   ],
+   "published": "2027-01-26",
+   "isbn13": "9786597663415",
+   "cover": "https://covers.openlibrary.org/b/id/15768863-M.jpg",
+   "description": "",
+   "language": "por",
+   "url": "https://openlibrary.org/works/OL47153544W",
+   "sources": [
+    "open_library"
+   ],
+   "matched": {
+    "categories": [
+     "literature"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "h:fbf0771ae8840b49",
+   "title": "植物猎人的种子袋",
+   "subtitle": "",
+   "authors": [
+    "周琰"
+   ],
+   "publisher": "光启书局",
+   "categories": [
+    "艺术设计"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35698556.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38672119/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "艺术"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "isbn:9786253027193",
+   "title": "Book Direct in the Age of AI Search",
+   "subtitle": "A Field Guide for Independent Hotels (2027 Edition)",
+   "authors": [
+    "Metehan Karataş"
+   ],
+   "publisher": "MK Yeni Medya",
+   "categories": [
+    "Hotels",
+    "Hospitality industry",
+    "Hotel management",
+    "Marketing",
+    "Internet marketing",
+    "Search engine optimization",
+    "Artificial intelligence",
+    "Online reviews"
+   ],
+   "published": "2026-12-07",
+   "isbn13": "9786253027193",
+   "cover": "https://covers.openlibrary.org/b/id/15768839-M.jpg",
+   "description": "",
+   "language": "tur",
+   "url": "https://openlibrary.org/works/OL47149858W",
+   "sources": [
+    "open_library"
+   ],
+   "matched": {
+    "categories": [
+     "optimization"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "h:e39a938eba57e776",
+   "title": "长风九万里",
+   "subtitle": "",
+   "authors": [
+    "王凯"
+   ],
+   "publisher": "北京十月文艺出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-12-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35752737.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/39022728/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "h:cdf253a5840d251d",
+   "title": "雨穴の家",
+   "subtitle": "",
+   "authors": [
+    "雨穴"
+   ],
+   "publisher": "双葉社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-13",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35629943.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38676860/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "h:89cb646b1f3c02c9",
+   "title": "容置疯狂：从精神分析角度理解精神病性的交流",
+   "subtitle": "",
+   "authors": [
+    "马库斯·埃文斯"
+   ],
+   "publisher": "商务印书馆",
+   "categories": [],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35755968.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38399940/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [],
+    "publishers": [
+     "商务印书馆"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "h:1af30c06d47dca34",
+   "title": "学则须疑：“古史辨运动”再研究",
+   "subtitle": "",
+   "authors": [
+    "李长银"
+   ],
+   "publisher": "中华书局",
+   "categories": [],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35743494.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38923202/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [],
+    "publishers": [
+     "中华书局"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "h:8be0760eea6c4c67",
+   "title": "剧场奇案",
+   "subtitle": "",
+   "authors": [
+    "詹姆斯·亚飞"
+   ],
+   "publisher": "浙江文艺出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35667570.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38362468/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "h:e635c6837193a598",
+   "title": "保星的语言",
+   "subtitle": "",
+   "authors": [
+    "杰克·万斯"
+   ],
+   "publisher": "新星出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35691938.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38672274/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "h:43ee7bd9f7a33a8f",
+   "title": "恩菲里奥",
+   "subtitle": "",
+   "authors": [
+    "杰克·万斯"
+   ],
+   "publisher": "新星出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35691939.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38672273/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "h:0281771c6b0ea92d",
+   "title": "科里丰的领地",
+   "subtitle": "",
+   "authors": [
+    "杰克·万斯"
+   ],
+   "publisher": "新星出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img2.doubanio.com/view/subject/s/public/s35691941.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38672276/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-14"
+  },
   {
    "id": "h:d6134aacc52dae9b",
    "title": "心物件",

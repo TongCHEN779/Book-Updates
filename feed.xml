@@ -4,7 +4,84 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Sun, 13 Dec 2026 07:38:11 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 08:02:54 +0000</lastBuildDate>
+  <item>
+    <title>Esopo fabuloso</title>
+    <link>https://openlibrary.org/works/OL47153544W</link>
+    <guid isPermaLink="false">isbn:9786597663415</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[Daniel Kondo, Adriana Fernandes · Escarlate · 2027-01-26]]></description>
+  </item>
+  <item>
+    <title>植物猎人的种子袋</title>
+    <link>https://book.douban.com/subject/38672119/</link>
+    <guid isPermaLink="false">h:fbf0771ae8840b49</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[周琰 · 光启书局 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>Book Direct in the Age of AI Search</title>
+    <link>https://openlibrary.org/works/OL47149858W</link>
+    <guid isPermaLink="false">isbn:9786253027193</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[Metehan Karataş · MK Yeni Medya · 2026-12-07]]></description>
+  </item>
+  <item>
+    <title>长风九万里</title>
+    <link>https://book.douban.com/subject/39022728/</link>
+    <guid isPermaLink="false">h:e39a938eba57e776</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[王凯 · 北京十月文艺出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>雨穴の家</title>
+    <link>https://book.douban.com/subject/38676860/</link>
+    <guid isPermaLink="false">h:cdf253a5840d251d</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[雨穴 · 双葉社 · 2026-11-13]]></description>
+  </item>
+  <item>
+    <title>容置疯狂：从精神分析角度理解精神病性的交流</title>
+    <link>https://book.douban.com/subject/38399940/</link>
+    <guid isPermaLink="false">h:89cb646b1f3c02c9</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[马库斯·埃文斯 · 商务印书馆 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>学则须疑：“古史辨运动”再研究</title>
+    <link>https://book.douban.com/subject/38923202/</link>
+    <guid isPermaLink="false">h:1af30c06d47dca34</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[李长银 · 中华书局 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>剧场奇案</title>
+    <link>https://book.douban.com/subject/38362468/</link>
+    <guid isPermaLink="false">h:8be0760eea6c4c67</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[詹姆斯·亚飞 · 浙江文艺出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>保星的语言</title>
+    <link>https://book.douban.com/subject/38672274/</link>
+    <guid isPermaLink="false">h:e635c6837193a598</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[杰克·万斯 · 新星出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>恩菲里奥</title>
+    <link>https://book.douban.com/subject/38672273/</link>
+    <guid isPermaLink="false">h:43ee7bd9f7a33a8f</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[杰克·万斯 · 新星出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>科里丰的领地</title>
+    <link>https://book.douban.com/subject/38672276/</link>
+    <guid isPermaLink="false">h:0281771c6b0ea92d</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[杰克·万斯 · 新星出版社 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>心物件</title>
     <link>https://book.douban.com/subject/38676732/</link>
@@ -277,83 +354,6 @@
     <guid isPermaLink="false">h:c587dd881c81f6a0</guid>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[特雷齐娅·莫拉 · 广西师范大学出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>未见坂</title>
-    <link>https://book.douban.com/subject/38212423/</link>
-    <guid isPermaLink="false">h:31e37930c0937e1a</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[堀江敏幸 · 湖南文艺出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>汉画像的世界：图像与谶纬美学</title>
-    <link>https://book.douban.com/subject/37502399/</link>
-    <guid isPermaLink="false">h:302b55b3df98bf91</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[朱存明 等 · 商务印书馆 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>必须保卫现实：人工智能和数字世界威胁下的人类生存手册</title>
-    <link>https://book.douban.com/subject/38676227/</link>
-    <guid isPermaLink="false">h:5a9c29e77da1fd00</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[约阿希姆·鲍尔 · 上海译文出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>不完美母女</title>
-    <link>https://book.douban.com/subject/39007807/</link>
-    <guid isPermaLink="false">h:cad44002e2fdd21b</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[李书修 · 四川文艺出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>兔子如履薄冰</title>
-    <link>https://book.douban.com/subject/38374438/</link>
-    <guid isPermaLink="false">h:4327a5d731abfe16</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[贵志祐介 · 新星出版社 · 2026-12-01]]></description>
-  </item>
-  <item>
-    <title>诗性的人：随笔与访谈</title>
-    <link>https://book.douban.com/subject/38189688/</link>
-    <guid isPermaLink="false">h:2d6b5874e798249c</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[丹尼洛·契斯 · 广东人民出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>赌徒</title>
-    <link>https://book.douban.com/subject/38589692/</link>
-    <guid isPermaLink="false">h:f94e1d7d7aa3a94e</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[陀思妥耶夫斯基 · 文汇出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>空港</title>
-    <link>https://book.douban.com/subject/38938150/</link>
-    <guid isPermaLink="false">h:f14ff7ccd351d5aa</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[张惠雯 · 山东文艺出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>壶中野史</title>
-    <link>https://book.douban.com/subject/38907949/</link>
-    <guid isPermaLink="false">h:6077712f7d3715de</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[丁芳林 · 湖南文艺出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>伟大的异乡人：福柯论文学与语言</title>
-    <link>https://book.douban.com/subject/38446081/</link>
-    <guid isPermaLink="false">h:b5fb0dbec7ec2991</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[米歇尔·福柯 · 生活·读书·新知三联书店 · 2027-01-01]]></description>
-  </item>
-  <item>
-    <title>烟火蒸腾：《金瓶梅》中的明代生活世界</title>
-    <link>https://book.douban.com/subject/37532741/</link>
-    <guid isPermaLink="false">h:f80f44f503335327</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[占芳 · 北京大学出版社 · 2027-01-01]]></description>
   </item>
 </channel>
 </rss>
