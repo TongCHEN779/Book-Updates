@@ -4,7 +4,49 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Mon, 14 Dec 2026 08:02:54 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 14:09:29 +0000</lastBuildDate>
+  <item>
+    <title>妈语</title>
+    <link>https://book.douban.com/subject/39060322/</link>
+    <guid isPermaLink="false">h:f30c41b9482029b9</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[徐晴 · 人民文学出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>金庸的两个世界</title>
+    <link>https://book.douban.com/subject/38642715/</link>
+    <guid isPermaLink="false">h:f0b6cc816dccc264</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[李怀宇 · 四川人民出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>天生胆小鬼</title>
+    <link>https://book.douban.com/subject/38925872/</link>
+    <guid isPermaLink="false">h:40cdf30af986edfb</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[金原瞳 · 中信出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>明河与暗流：中国现代著名作家的藏书与文学世界</title>
+    <link>https://book.douban.com/subject/39088330/</link>
+    <guid isPermaLink="false">h:39e62b19b7e463a4</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[张鸿声 · 生活·读书·新知三联书店 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>与魔的搏斗：荷尔德林、克莱斯特、尼采</title>
+    <link>https://book.douban.com/subject/38676224/</link>
+    <guid isPermaLink="false">h:cdf96190f52cb3d8</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[斯特凡·茨威格 · 上海译文出版社 · 2026-11-20]]></description>
+  </item>
+  <item>
+    <title>《论语》的形成：出土文献孔子语录研究</title>
+    <link>https://book.douban.com/subject/39006245/</link>
+    <guid isPermaLink="false">h:a627bfb349e01e98</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[未知作者 · 中华书局 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>Esopo fabuloso</title>
     <link>https://openlibrary.org/works/OL47153544W</link>
@@ -312,48 +354,6 @@
     <guid isPermaLink="false">h:183faf6a22972bd1</guid>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[杰克·万斯 · 新星出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>约翰·契弗日记</title>
-    <link>https://book.douban.com/subject/38480545/</link>
-    <guid isPermaLink="false">h:a26ccafaba43998c</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[约翰·契弗 · 译林出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>轻抚水，轻抚风</title>
-    <link>https://book.douban.com/subject/38561909/</link>
-    <guid isPermaLink="false">h:ca6a9fd6ffbd4fa4</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[阿摩司·奥兹 · 人民文学出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>黑夜之书</title>
-    <link>https://book.douban.com/subject/38594020/</link>
-    <guid isPermaLink="false">h:c48f75d8e0f1ab3b</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[阿古斯蒂娜·巴斯特利卡 · 作家出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>堂吉诃德：袖珍插图本</title>
-    <link>https://book.douban.com/subject/38990624/</link>
-    <guid isPermaLink="false">h:d96268e187cda4fe</guid>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[塞万提斯 · 云南人民出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>春醪集</title>
-    <link>https://book.douban.com/subject/38673149/</link>
-    <guid isPermaLink="false">h:ae82d145da870bdc</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[梁遇春 · 上海译文出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>在绳上</title>
-    <link>https://book.douban.com/subject/38565012/</link>
-    <guid isPermaLink="false">h:c587dd881c81f6a0</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[特雷齐娅·莫拉 · 广西师范大学出版社 · 2026-11-01]]></description>
   </item>
 </channel>
 </rss>

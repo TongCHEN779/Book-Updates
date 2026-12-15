@@ -1,7 +1,185 @@
 {
- "updated": "2026-12-14T08:02:54+00:00",
- "count": 545,
+ "updated": "2026-12-15T14:09:29+00:00",
+ "count": 551,
  "books": [
+  {
+   "id": "h:f30c41b9482029b9",
+   "title": "妈语",
+   "subtitle": "",
+   "authors": [
+    "徐晴"
+   ],
+   "publisher": "人民文学出版社",
+   "categories": [
+    "文学"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img2.doubanio.com/view/subject/s/public/s35748831.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/39060322/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "人民文学出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "h:f0b6cc816dccc264",
+   "title": "金庸的两个世界",
+   "subtitle": "",
+   "authors": [
+    "李怀宇"
+   ],
+   "publisher": "四川人民出版社",
+   "categories": [
+    "文学"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35710332.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38642715/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "h:40cdf30af986edfb",
+   "title": "天生胆小鬼",
+   "subtitle": "",
+   "authors": [
+    "金原瞳"
+   ],
+   "publisher": "中信出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-12-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35687687.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38925872/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "中信出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "h:39e62b19b7e463a4",
+   "title": "明河与暗流：中国现代著名作家的藏书与文学世界",
+   "subtitle": "",
+   "authors": [
+    "张鸿声"
+   ],
+   "publisher": "生活·读书·新知三联书店",
+   "categories": [
+    "文学"
+   ],
+   "published": "2026-12-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35732496.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/39088330/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "生活·读书·新知三联书店"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "h:cdf96190f52cb3d8",
+   "title": "与魔的搏斗：荷尔德林、克莱斯特、尼采",
+   "subtitle": "",
+   "authors": [
+    "斯特凡·茨威格"
+   ],
+   "publisher": "上海译文出版社",
+   "categories": [
+    "文学"
+   ],
+   "published": "2026-11-20",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35687950.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38676224/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "上海译文出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "h:a627bfb349e01e98",
+   "title": "《论语》的形成：出土文献孔子语录研究",
+   "subtitle": "",
+   "authors": [],
+   "publisher": "中华书局",
+   "categories": [],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35682409.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/39006245/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [],
+    "publishers": [
+     "中华书局"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-15"
+  },
   {
    "id": "isbn:9786597663415",
    "title": "Esopo fabuloso",

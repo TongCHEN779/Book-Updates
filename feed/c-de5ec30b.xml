@@ -4,7 +4,42 @@
   <title>New Books · 文学</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Mon, 14 Dec 2026 08:02:54 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 14:09:29 +0000</lastBuildDate>
+  <item>
+    <title>妈语</title>
+    <link>https://book.douban.com/subject/39060322/</link>
+    <guid isPermaLink="false">h:f30c41b9482029b9</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[徐晴 · 人民文学出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>金庸的两个世界</title>
+    <link>https://book.douban.com/subject/38642715/</link>
+    <guid isPermaLink="false">h:f0b6cc816dccc264</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[李怀宇 · 四川人民出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>天生胆小鬼</title>
+    <link>https://book.douban.com/subject/38925872/</link>
+    <guid isPermaLink="false">h:40cdf30af986edfb</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[金原瞳 · 中信出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>明河与暗流：中国现代著名作家的藏书与文学世界</title>
+    <link>https://book.douban.com/subject/39088330/</link>
+    <guid isPermaLink="false">h:39e62b19b7e463a4</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[张鸿声 · 生活·读书·新知三联书店 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>与魔的搏斗：荷尔德林、克莱斯特、尼采</title>
+    <link>https://book.douban.com/subject/38676224/</link>
+    <guid isPermaLink="false">h:cdf96190f52cb3d8</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[斯特凡·茨威格 · 上海译文出版社 · 2026-11-20]]></description>
+  </item>
   <item>
     <title>长风九万里</title>
     <link>https://book.douban.com/subject/39022728/</link>
@@ -319,41 +354,6 @@
     <guid isPermaLink="false">h:b34fe5dd94b05eb7</guid>
     <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[马伯庸 · 上海文艺出版社 · 2026-12-01]]></description>
-  </item>
-  <item>
-    <title>失败：如何踉跄前行</title>
-    <link>https://book.douban.com/subject/38913518/</link>
-    <guid isPermaLink="false">h:54eb45e51def4a39</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[克拉罗 · 中信出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>螃蟹挥钳而来</title>
-    <link>https://book.douban.com/subject/38904204/</link>
-    <guid isPermaLink="false">h:2f023677125c2c15</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[杨雪菲 · 人民文学出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>洞</title>
-    <link>https://book.douban.com/subject/38561739/</link>
-    <guid isPermaLink="false">h:d9984ba87be3c030</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[片惠英 · 江苏凤凰文艺出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>假如比尔街可以作证</title>
-    <link>https://book.douban.com/subject/38582255/</link>
-    <guid isPermaLink="false">h:85a10514ac3fcc2f</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[詹姆斯·鲍德温 · 中信出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>江湖消亡史：过河卒</title>
-    <link>https://book.douban.com/subject/38575716/</link>
-    <guid isPermaLink="false">h:d4fae7ce6126113f</guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[慕容无言 · 北京联合出版公司 · 2026-11-01]]></description>
   </item>
 </channel>
 </rss>
