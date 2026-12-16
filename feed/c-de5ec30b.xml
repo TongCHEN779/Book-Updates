@@ -4,7 +4,35 @@
   <title>New Books · 文学</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Tue, 15 Dec 2026 14:09:29 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 08:42:44 +0000</lastBuildDate>
+  <item>
+    <title>祈祷落幕时</title>
+    <link>https://book.douban.com/subject/39107881/</link>
+    <guid isPermaLink="false">h:1a3c5a30fed8e180</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[东野圭吾 · 南海出版公司 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>耻辱龛</title>
+    <link>https://book.douban.com/subject/38676718/</link>
+    <guid isPermaLink="false">h:e364f812fcf32769</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[伊斯玛依尔·卡达莱 · 上海译文出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>黑暗临岛</title>
+    <link>https://book.douban.com/subject/38645126/</link>
+    <guid isPermaLink="false">h:5a99d11835fd5916</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[凯文·巴里 · 上海人民出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>恶意之山</title>
+    <link>https://book.douban.com/subject/38561906/</link>
+    <guid isPermaLink="false">h:59d8f63111824ddf</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[阿摩司·奥兹 · 人民文学出版社 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>妈语</title>
     <link>https://book.douban.com/subject/39060322/</link>
@@ -326,34 +354,6 @@
     <guid isPermaLink="false">h:2d6b5874e798249c</guid>
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[丹尼洛·契斯 · 广东人民出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>赌徒</title>
-    <link>https://book.douban.com/subject/38589692/</link>
-    <guid isPermaLink="false">h:f94e1d7d7aa3a94e</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[陀思妥耶夫斯基 · 文汇出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>空港</title>
-    <link>https://book.douban.com/subject/38938150/</link>
-    <guid isPermaLink="false">h:f14ff7ccd351d5aa</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[张惠雯 · 山东文艺出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>壶中野史</title>
-    <link>https://book.douban.com/subject/38907949/</link>
-    <guid isPermaLink="false">h:6077712f7d3715de</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[丁芳林 · 湖南文艺出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>楚弓计划</title>
-    <link>https://book.douban.com/subject/37308184/</link>
-    <guid isPermaLink="false">h:b34fe5dd94b05eb7</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[马伯庸 · 上海文艺出版社 · 2026-12-01]]></description>
   </item>
 </channel>
 </rss>

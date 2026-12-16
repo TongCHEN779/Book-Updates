@@ -1,7 +1,183 @@
 {
- "updated": "2026-12-15T14:09:29+00:00",
- "count": 551,
+ "updated": "2026-12-16T08:42:44+00:00",
+ "count": 557,
  "books": [
+  {
+   "id": "h:1a3c5a30fed8e180",
+   "title": "祈祷落幕时",
+   "subtitle": "",
+   "authors": [
+    "东野圭吾"
+   ],
+   "publisher": "南海出版公司",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-12-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35744179.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/39107881/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "h:3e264f48901172bd",
+   "title": "京都动画纵火案",
+   "subtitle": "",
+   "authors": [
+    "日本《朝日新闻》采访组"
+   ],
+   "publisher": "中信出版社",
+   "categories": [],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35694570.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38423926/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [],
+    "publishers": [
+     "中信出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "h:e364f812fcf32769",
+   "title": "耻辱龛",
+   "subtitle": "",
+   "authors": [
+    "伊斯玛依尔·卡达莱"
+   ],
+   "publisher": "上海译文出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35689070.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38676718/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "上海译文出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "h:5a99d11835fd5916",
+   "title": "黑暗临岛",
+   "subtitle": "",
+   "authors": [
+    "凯文·巴里"
+   ],
+   "publisher": "上海人民出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35712345.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38645126/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "h:59d8f63111824ddf",
+   "title": "恶意之山",
+   "subtitle": "",
+   "authors": [
+    "阿摩司·奥兹"
+   ],
+   "publisher": "人民文学出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35581740.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38561906/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "人民文学出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "h:b1f33a1dd5fae93a",
+   "title": "马格利特的思想实验室",
+   "subtitle": "",
+   "authors": [
+    "格扎维埃·卡诺纳"
+   ],
+   "publisher": "四川美术出版社",
+   "categories": [
+    "艺术设计"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35669215.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38993261/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "艺术"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-16"
+  },
   {
    "id": "h:f30c41b9482029b9",
    "title": "妈语",
