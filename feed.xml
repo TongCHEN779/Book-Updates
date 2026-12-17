@@ -4,7 +4,14 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Thu, 17 Dec 2026 00:19:05 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 22:15:48 +0000</lastBuildDate>
+  <item>
+    <title>理解现代绘画</title>
+    <link>https://book.douban.com/subject/38676716/</link>
+    <guid isPermaLink="false">h:2a5b51d69a7097a5</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[赫伯特·里德 · 上海人民出版社 · 2026-12-01]]></description>
+  </item>
   <item>
     <title>祈祷落幕时</title>
     <link>https://book.douban.com/subject/39107881/</link>
@@ -347,13 +354,6 @@
     <guid isPermaLink="false">h:6611f2a915ac7de1</guid>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[东野圭吾 · 南海出版公司 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>激进正统派</title>
-    <link>https://book.douban.com/subject/38571724/</link>
-    <guid isPermaLink="false">h:1071358aab3f47ef</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[约翰·米尔班克 · 生活·读书·新知三联书店 · 2026-10-01]]></description>
   </item>
 </channel>
 </rss>
