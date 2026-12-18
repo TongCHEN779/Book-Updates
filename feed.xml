@@ -4,7 +4,42 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Thu, 17 Dec 2026 22:15:48 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 22:10:36 +0000</lastBuildDate>
+  <item>
+    <title>故土</title>
+    <link>https://book.douban.com/subject/39016345/</link>
+    <guid isPermaLink="false">h:26f24de68cba838e</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[布克哈德·比尔格 · 文汇出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>鲸歌</title>
+    <link>https://book.douban.com/subject/39040614/</link>
+    <guid isPermaLink="false">h:84d4e8a599fc8d7f</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[阮夕清 · 上海文艺出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>被噤声的音乐：肖斯塔科维奇和他的十五首弦乐四重奏</title>
+    <link>https://book.douban.com/subject/37835737/</link>
+    <guid isPermaLink="false">h:49cfa86f5b666509</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[温迪·莱塞（Wendy Lesser） · 江苏人民出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>布鲁塞尔一家人</title>
+    <link>https://book.douban.com/subject/38612553/</link>
+    <guid isPermaLink="false">h:0fa60bc6afdd28ab</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[香特尔·阿克曼 · 四川文艺出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>霍杜巴尔：卡雷尔·恰佩克哲学小说三部曲</title>
+    <link>https://book.douban.com/subject/38992551/</link>
+    <guid isPermaLink="false">h:477394dd0952c4d1</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[卡雷尔·恰佩克 · 花城出版社 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>理解现代绘画</title>
     <link>https://book.douban.com/subject/38676716/</link>
@@ -319,41 +354,6 @@
     <guid isPermaLink="false">h:72cfafdec9a9a9f6</guid>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[卢齐安·布拉加 等 · 花城出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>我失去了后山</title>
-    <link>https://book.douban.com/subject/38540780/</link>
-    <guid isPermaLink="false">h:8156a5354724d42e</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[朴婉绪 · 上海书店出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>白鲸：插图口袋本</title>
-    <link>https://book.douban.com/subject/38540656/</link>
-    <guid isPermaLink="false">h:76dde0c5719eb423</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[赫尔曼·梅尔维尔 · 湖南文艺出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>阿耆尼</title>
-    <link>https://book.douban.com/subject/37562584/</link>
-    <guid isPermaLink="false">h:1321f1580ce4d141</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[张玲玲 · 中国工人出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>异度旅社</title>
-    <link>https://book.douban.com/subject/38370130/</link>
-    <guid isPermaLink="false">h:6ba578497f949ed8</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[远瞳 · 新世纪出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>布鲁特斯的心脏</title>
-    <link>https://book.douban.com/subject/37507463/</link>
-    <guid isPermaLink="false">h:6611f2a915ac7de1</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[东野圭吾 · 南海出版公司 · 2026-11-01]]></description>
   </item>
 </channel>
 </rss>

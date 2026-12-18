@@ -4,7 +4,35 @@
   <title>New Books · 文学</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Thu, 17 Dec 2026 22:15:48 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 22:10:36 +0000</lastBuildDate>
+  <item>
+    <title>故土</title>
+    <link>https://book.douban.com/subject/39016345/</link>
+    <guid isPermaLink="false">h:26f24de68cba838e</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[布克哈德·比尔格 · 文汇出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>鲸歌</title>
+    <link>https://book.douban.com/subject/39040614/</link>
+    <guid isPermaLink="false">h:84d4e8a599fc8d7f</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[阮夕清 · 上海文艺出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>布鲁塞尔一家人</title>
+    <link>https://book.douban.com/subject/38612553/</link>
+    <guid isPermaLink="false">h:0fa60bc6afdd28ab</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[香特尔·阿克曼 · 四川文艺出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>霍杜巴尔：卡雷尔·恰佩克哲学小说三部曲</title>
+    <link>https://book.douban.com/subject/38992551/</link>
+    <guid isPermaLink="false">h:477394dd0952c4d1</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[卡雷尔·恰佩克 · 花城出版社 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>祈祷落幕时</title>
     <link>https://book.douban.com/subject/39107881/</link>
@@ -326,34 +354,6 @@
     <guid isPermaLink="false">h:c587dd881c81f6a0</guid>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[特雷齐娅·莫拉 · 广西师范大学出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>未见坂</title>
-    <link>https://book.douban.com/subject/38212423/</link>
-    <guid isPermaLink="false">h:31e37930c0937e1a</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[堀江敏幸 · 湖南文艺出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>不完美母女</title>
-    <link>https://book.douban.com/subject/39007807/</link>
-    <guid isPermaLink="false">h:cad44002e2fdd21b</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[李书修 · 四川文艺出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>兔子如履薄冰</title>
-    <link>https://book.douban.com/subject/38374438/</link>
-    <guid isPermaLink="false">h:4327a5d731abfe16</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[贵志祐介 · 新星出版社 · 2026-12-01]]></description>
-  </item>
-  <item>
-    <title>诗性的人：随笔与访谈</title>
-    <link>https://book.douban.com/subject/38189688/</link>
-    <guid isPermaLink="false">h:2d6b5874e798249c</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[丹尼洛·契斯 · 广东人民出版社 · 2026-11-01]]></description>
   </item>
 </channel>
 </rss>

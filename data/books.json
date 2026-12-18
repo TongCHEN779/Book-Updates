@@ -1,7 +1,152 @@
 {
- "updated": "2026-12-17T22:15:48+00:00",
- "count": 558,
+ "updated": "2026-12-18T22:10:36+00:00",
+ "count": 563,
  "books": [
+  {
+   "id": "h:26f24de68cba838e",
+   "title": "故土",
+   "subtitle": "",
+   "authors": [
+    "布克哈德·比尔格"
+   ],
+   "publisher": "文汇出版社",
+   "categories": [
+    "文学"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img2.doubanio.com/view/subject/s/public/s35755381.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/39016345/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "h:84d4e8a599fc8d7f",
+   "title": "鲸歌",
+   "subtitle": "",
+   "authors": [
+    "阮夕清"
+   ],
+   "publisher": "上海文艺出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35724410.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/39040614/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "h:49cfa86f5b666509",
+   "title": "被噤声的音乐：肖斯塔科维奇和他的十五首弦乐四重奏",
+   "subtitle": "",
+   "authors": [
+    "温迪·莱塞（Wendy Lesser）"
+   ],
+   "publisher": "江苏人民出版社",
+   "categories": [
+    "艺术设计"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35763502.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/37835737/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "艺术"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "h:0fa60bc6afdd28ab",
+   "title": "布鲁塞尔一家人",
+   "subtitle": "",
+   "authors": [
+    "香特尔·阿克曼"
+   ],
+   "publisher": "四川文艺出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-12-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35645525.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38612553/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "h:477394dd0952c4d1",
+   "title": "霍杜巴尔：卡雷尔·恰佩克哲学小说三部曲",
+   "subtitle": "",
+   "authors": [
+    "卡雷尔·恰佩克"
+   ],
+   "publisher": "花城出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35674095.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38992551/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-18"
+  },
   {
    "id": "h:2a5b51d69a7097a5",
    "title": "理解现代绘画",
