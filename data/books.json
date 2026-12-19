@@ -1,7 +1,67 @@
 {
- "updated": "2026-12-18T22:10:36+00:00",
- "count": 563,
+ "updated": "2026-12-19T21:29:04+00:00",
+ "count": 565,
  "books": [
+  {
+   "id": "h:767fcebfd5db13b5",
+   "title": "烟河：朱鹭号三部曲（第二部）",
+   "subtitle": "",
+   "authors": [
+    "阿米塔夫·高希"
+   ],
+   "publisher": "浙江文艺出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35706600.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38557289/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "h:c54392c8a0f721f1",
+   "title": "名门",
+   "subtitle": "",
+   "authors": [
+    "科尔姆·托宾"
+   ],
+   "publisher": "中信出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-01-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35692050.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38582254/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "中信出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-19"
+  },
   {
    "id": "h:26f24de68cba838e",
    "title": "故土",

@@ -4,7 +4,21 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Fri, 18 Dec 2026 22:10:36 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 21:29:04 +0000</lastBuildDate>
+  <item>
+    <title>烟河：朱鹭号三部曲（第二部）</title>
+    <link>https://book.douban.com/subject/38557289/</link>
+    <guid isPermaLink="false">h:767fcebfd5db13b5</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[阿米塔夫·高希 · 浙江文艺出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>名门</title>
+    <link>https://book.douban.com/subject/38582254/</link>
+    <guid isPermaLink="false">h:c54392c8a0f721f1</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[科尔姆·托宾 · 中信出版社 · 2026-01-01]]></description>
+  </item>
   <item>
     <title>故土</title>
     <link>https://book.douban.com/subject/39016345/</link>
@@ -340,20 +354,6 @@
     <guid isPermaLink="false">h:76a3ebf58933e327</guid>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[彼得·伯格 · 北京大学出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>十种卡夫卡</title>
-    <link>https://book.douban.com/subject/38910525/</link>
-    <guid isPermaLink="false">h:887614ee7a105397</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[马伊亚·赫鲁什卡 · 上海文艺出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>世界的心已是一团不灭的火：罗马尼亚当代抒情诗选</title>
-    <link>https://book.douban.com/subject/38995327/</link>
-    <guid isPermaLink="false">h:72cfafdec9a9a9f6</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[卢齐安·布拉加 等 · 花城出版社 · 2026-11-01]]></description>
   </item>
 </channel>
 </rss>
