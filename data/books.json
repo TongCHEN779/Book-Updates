@@ -1,7 +1,127 @@
 {
- "updated": "2026-12-20T21:46:21+00:00",
- "count": 565,
+ "updated": "2026-12-22T00:48:02+00:00",
+ "count": 569,
  "books": [
+  {
+   "id": "h:cb1440811f63e35b",
+   "title": "疯人院纪事",
+   "subtitle": "",
+   "authors": [
+    "罗杰·范德维尔德"
+   ],
+   "publisher": "人民文学出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-12-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35666696.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38994734/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "人民文学出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "h:23a39855ac9a121b",
+   "title": "碎片的剩余：与当代文学史有关",
+   "subtitle": "",
+   "authors": [
+    "洪子诚"
+   ],
+   "publisher": "北京大学出版社",
+   "categories": [
+    "文学"
+   ],
+   "published": "2026-12-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35697382.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/39008034/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "北京大学出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "h:716a01d028d70160",
+   "title": "你喜欢更黑暗",
+   "subtitle": "",
+   "authors": [
+    "斯蒂芬·金"
+   ],
+   "publisher": "人民文学出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35674943.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38995390/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "人民文学出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "h:d881c3e8e98e971e",
+   "title": "关公封神记",
+   "subtitle": "",
+   "authors": [
+    "王帅"
+   ],
+   "publisher": "北京大学出版社",
+   "categories": [],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35714529.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38999496/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [],
+    "publishers": [
+     "北京大学出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-22"
+  },
   {
    "id": "h:767fcebfd5db13b5",
    "title": "烟河：朱鹭号三部曲（第二部）",

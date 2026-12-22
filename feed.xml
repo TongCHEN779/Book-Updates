@@ -4,7 +4,35 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Sun, 20 Dec 2026 21:46:21 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 00:48:02 +0000</lastBuildDate>
+  <item>
+    <title>疯人院纪事</title>
+    <link>https://book.douban.com/subject/38994734/</link>
+    <guid isPermaLink="false">h:cb1440811f63e35b</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[罗杰·范德维尔德 · 人民文学出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>碎片的剩余：与当代文学史有关</title>
+    <link>https://book.douban.com/subject/39008034/</link>
+    <guid isPermaLink="false">h:23a39855ac9a121b</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[洪子诚 · 北京大学出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>你喜欢更黑暗</title>
+    <link>https://book.douban.com/subject/38995390/</link>
+    <guid isPermaLink="false">h:716a01d028d70160</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[斯蒂芬·金 · 人民文学出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>关公封神记</title>
+    <link>https://book.douban.com/subject/38999496/</link>
+    <guid isPermaLink="false">h:d881c3e8e98e971e</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[王帅 · 北京大学出版社 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>烟河：朱鹭号三部曲（第二部）</title>
     <link>https://book.douban.com/subject/38557289/</link>
@@ -326,34 +354,6 @@
     <guid isPermaLink="false">h:444bc34c1561b062</guid>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[布鲁斯·斯特林 · 漓江出版社 · 2027-01-01]]></description>
-  </item>
-  <item>
-    <title>带孔F的初恋祭</title>
-    <link>https://book.douban.com/subject/38593545/</link>
-    <guid isPermaLink="false">h:76c6ca6b46045f78</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[多和田叶子 · 广西师范大学出版社 · 2026-12-15]]></description>
-  </item>
-  <item>
-    <title>过平原</title>
-    <link>https://book.douban.com/subject/39011892/</link>
-    <guid isPermaLink="false">h:a5c1fcf6aaca4aeb</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[孙一圣 · 广西师范大学出版社 · 2026-12-01]]></description>
-  </item>
-  <item>
-    <title>风景与风景</title>
-    <link>https://book.douban.com/subject/38910309/</link>
-    <guid isPermaLink="false">h:34e791e819f08e69</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[杰拉尔德·穆南 · 中国工人出版社 · 2026-12-01]]></description>
-  </item>
-  <item>
-    <title>现实的社会建构：知识社会学论纲</title>
-    <link>https://book.douban.com/subject/38381126/</link>
-    <guid isPermaLink="false">h:76a3ebf58933e327</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[彼得·伯格 · 北京大学出版社 · 2026-11-01]]></description>
   </item>
 </channel>
 </rss>

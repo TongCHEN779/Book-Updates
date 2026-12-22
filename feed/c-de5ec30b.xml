@@ -4,7 +4,28 @@
   <title>New Books · 文学</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Sun, 20 Dec 2026 21:46:21 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 00:48:02 +0000</lastBuildDate>
+  <item>
+    <title>疯人院纪事</title>
+    <link>https://book.douban.com/subject/38994734/</link>
+    <guid isPermaLink="false">h:cb1440811f63e35b</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[罗杰·范德维尔德 · 人民文学出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>碎片的剩余：与当代文学史有关</title>
+    <link>https://book.douban.com/subject/39008034/</link>
+    <guid isPermaLink="false">h:23a39855ac9a121b</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[洪子诚 · 北京大学出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>你喜欢更黑暗</title>
+    <link>https://book.douban.com/subject/38995390/</link>
+    <guid isPermaLink="false">h:716a01d028d70160</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[斯蒂芬·金 · 人民文学出版社 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>烟河：朱鹭号三部曲（第二部）</title>
     <link>https://book.douban.com/subject/38557289/</link>
@@ -333,27 +354,6 @@
     <guid isPermaLink="false">h:a26ccafaba43998c</guid>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[约翰·契弗 · 译林出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>轻抚水，轻抚风</title>
-    <link>https://book.douban.com/subject/38561909/</link>
-    <guid isPermaLink="false">h:ca6a9fd6ffbd4fa4</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[阿摩司·奥兹 · 人民文学出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>黑夜之书</title>
-    <link>https://book.douban.com/subject/38594020/</link>
-    <guid isPermaLink="false">h:c48f75d8e0f1ab3b</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[阿古斯蒂娜·巴斯特利卡 · 作家出版社 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>堂吉诃德：袖珍插图本</title>
-    <link>https://book.douban.com/subject/38990624/</link>
-    <guid isPermaLink="false">h:d96268e187cda4fe</guid>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[塞万提斯 · 云南人民出版社 · 2026-11-01]]></description>
   </item>
 </channel>
 </rss>
