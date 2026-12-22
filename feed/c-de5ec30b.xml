@@ -4,7 +4,7 @@
   <title>New Books · 文学</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Tue, 22 Dec 2026 00:48:02 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 23:17:48 +0000</lastBuildDate>
   <item>
     <title>疯人院纪事</title>
     <link>https://book.douban.com/subject/38994734/</link>
@@ -20,11 +20,39 @@
     <description><![CDATA[洪子诚 · 北京大学出版社 · 2026-12-01]]></description>
   </item>
   <item>
+    <title>if的悲剧</title>
+    <link>https://book.douban.com/subject/37818807/</link>
+    <guid isPermaLink="false">h:2369868acf243e03</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[浦贺和宏 · 江苏凤凰文艺出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
     <title>你喜欢更黑暗</title>
     <link>https://book.douban.com/subject/38995390/</link>
     <guid isPermaLink="false">h:716a01d028d70160</guid>
     <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[斯蒂芬·金 · 人民文学出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>半农书翰</title>
+    <link>https://book.douban.com/subject/38520539/</link>
+    <guid isPermaLink="false">h:e733d727eac1625d</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[刘半农 著 · 商务印书馆 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>三个畿尼</title>
+    <link>https://book.douban.com/subject/38672018/</link>
+    <guid isPermaLink="false">h:f1a8e78376191d92</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[弗吉尼亚·伍尔夫 · 上海译文出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>或许在别处</title>
+    <link>https://book.douban.com/subject/38561907/</link>
+    <guid isPermaLink="false">h:fa2615fbef929f55</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[阿摩司·奥兹 · 人民文学出版社 · 2026-11-01]]></description>
   </item>
   <item>
     <title>烟河：朱鹭号三部曲（第二部）</title>
@@ -326,34 +354,6 @@
     <guid isPermaLink="false">h:f56dc881b09c1d4c</guid>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[肖大妹 · 广西师范大学出版社 · 2026-12-01]]></description>
-  </item>
-  <item>
-    <title>你的来信是我的历险：弗吉尼亚·伍尔夫与利顿·斯特雷奇通信集</title>
-    <link>https://book.douban.com/subject/38672019/</link>
-    <guid isPermaLink="false">h:872dd9817f9efcf3</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[弗吉尼亚·伍尔夫 · 上海译文出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>证据之书</title>
-    <link>https://book.douban.com/subject/38674814/</link>
-    <guid isPermaLink="false">h:d56b4dd6ad29c3ee</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[约翰·班维尔 · 湖南文艺出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>濒死的地球</title>
-    <link>https://book.douban.com/subject/38672275/</link>
-    <guid isPermaLink="false">h:183faf6a22972bd1</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[杰克·万斯 · 新星出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>约翰·契弗日记</title>
-    <link>https://book.douban.com/subject/38480545/</link>
-    <guid isPermaLink="false">h:a26ccafaba43998c</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[约翰·契弗 · 译林出版社 · 2026-11-01]]></description>
   </item>
 </channel>
 </rss>

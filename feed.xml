@@ -4,7 +4,7 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Tue, 22 Dec 2026 00:48:02 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 23:17:48 +0000</lastBuildDate>
   <item>
     <title>疯人院纪事</title>
     <link>https://book.douban.com/subject/38994734/</link>
@@ -20,6 +20,13 @@
     <description><![CDATA[洪子诚 · 北京大学出版社 · 2026-12-01]]></description>
   </item>
   <item>
+    <title>if的悲剧</title>
+    <link>https://book.douban.com/subject/37818807/</link>
+    <guid isPermaLink="false">h:2369868acf243e03</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[浦贺和宏 · 江苏凤凰文艺出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
     <title>你喜欢更黑暗</title>
     <link>https://book.douban.com/subject/38995390/</link>
     <guid isPermaLink="false">h:716a01d028d70160</guid>
@@ -32,6 +39,27 @@
     <guid isPermaLink="false">h:d881c3e8e98e971e</guid>
     <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[王帅 · 北京大学出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>半农书翰</title>
+    <link>https://book.douban.com/subject/38520539/</link>
+    <guid isPermaLink="false">h:e733d727eac1625d</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[刘半农 著 · 商务印书馆 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>三个畿尼</title>
+    <link>https://book.douban.com/subject/38672018/</link>
+    <guid isPermaLink="false">h:f1a8e78376191d92</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[弗吉尼亚·伍尔夫 · 上海译文出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>或许在别处</title>
+    <link>https://book.douban.com/subject/38561907/</link>
+    <guid isPermaLink="false">h:fa2615fbef929f55</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[阿摩司·奥兹 · 人民文学出版社 · 2026-11-01]]></description>
   </item>
   <item>
     <title>烟河：朱鹭号三部曲（第二部）</title>
@@ -326,34 +354,6 @@
     <guid isPermaLink="false">h:db3fcb1107c0f90b</guid>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[阿摩司·奥兹 · 人民文学出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>马格利特的思想实验室</title>
-    <link>https://book.douban.com/subject/38993261/</link>
-    <guid isPermaLink="false">h:12e0191bf33846a7</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[〔比利时〕格扎维埃·卡诺纳 · 四川美术出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>雪茫危机</title>
-    <link>https://book.douban.com/subject/37564967/</link>
-    <guid isPermaLink="false">h:2cf1af8a0e1d5b3b</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[真保裕一 · 北京时代华文书局 · 2027-01-01]]></description>
-  </item>
-  <item>
-    <title>烈火洪流：朱鹭号三部曲（第三部）</title>
-    <link>https://book.douban.com/subject/38598240/</link>
-    <guid isPermaLink="false">h:f9000cc06d73d9af</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[阿米塔夫·高希 · 浙江文艺出版社 · 2027-01-01]]></description>
-  </item>
-  <item>
-    <title>分裂矩阵</title>
-    <link>https://book.douban.com/subject/38676734/</link>
-    <guid isPermaLink="false">h:444bc34c1561b062</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[布鲁斯·斯特林 · 漓江出版社 · 2027-01-01]]></description>
   </item>
 </channel>
 </rss>

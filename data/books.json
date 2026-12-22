@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T00:48:02+00:00",
- "count": 569,
+ "updated": "2026-12-22T23:17:48+00:00",
+ "count": 573,
  "books": [
   {
    "id": "h:cb1440811f63e35b",
@@ -65,6 +65,35 @@
    "first_seen": "2026-12-22"
   },
   {
+   "id": "h:2369868acf243e03",
+   "title": "if的悲剧",
+   "subtitle": "",
+   "authors": [
+    "浦贺和宏"
+   ],
+   "publisher": "江苏凤凰文艺出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-12-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35749747.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/37818807/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h:716a01d028d70160",
    "title": "你喜欢更黑暗",
    "subtitle": "",
@@ -117,6 +146,99 @@
     "categories": [],
     "publishers": [
      "北京大学出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "h:e733d727eac1625d",
+   "title": "半农书翰",
+   "subtitle": "",
+   "authors": [
+    "刘半农 著"
+   ],
+   "publisher": "商务印书馆",
+   "categories": [
+    "文学"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img2.doubanio.com/view/subject/s/public/s35785031.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38520539/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "商务印书馆"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "h:f1a8e78376191d92",
+   "title": "三个畿尼",
+   "subtitle": "",
+   "authors": [
+    "弗吉尼亚·伍尔夫"
+   ],
+   "publisher": "上海译文出版社",
+   "categories": [
+    "文学"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35664353.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38672018/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "上海译文出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "h:fa2615fbef929f55",
+   "title": "或许在别处",
+   "subtitle": "",
+   "authors": [
+    "阿摩司·奥兹"
+   ],
+   "publisher": "人民文学出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img2.doubanio.com/view/subject/s/public/s35581741.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38561907/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "人民文学出版社"
     ],
     "authors": []
    },
