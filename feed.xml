@@ -4,7 +4,49 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Tue, 22 Dec 2026 23:17:48 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 23:13:48 +0000</lastBuildDate>
+  <item>
+    <title>恒河花海</title>
+    <link>https://book.douban.com/subject/38557288/</link>
+    <guid isPermaLink="false">h:4b87c6ef9c89452a</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[阿米塔夫·高希 · 浙江文艺出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>夺取游戏</title>
+    <link>https://book.douban.com/subject/37480339/</link>
+    <guid isPermaLink="false">h:cfabc52d01db0954</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[真保裕一 · 北京时代华文书局 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>被噤声的音乐：肖斯塔科维奇和他的十五首弦乐四重奏</title>
+    <link>https://book.douban.com/subject/37835737/</link>
+    <guid isPermaLink="false">h:dedb1f493f79417d</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[温迪·莱塞 · 江苏人民出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>我仍有最佳一手</title>
+    <link>https://book.douban.com/subject/39053560/</link>
+    <guid isPermaLink="false">h:b265be102db4c6f6</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[李世石 · 中信出版集团 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>心之死</title>
+    <link>https://book.douban.com/subject/38676231/</link>
+    <guid isPermaLink="false">h:bed22b00a5db6e9a</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[伊丽莎白·鲍恩 · 金城出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>树木</title>
+    <link>https://book.douban.com/subject/38213817/</link>
+    <guid isPermaLink="false">h:e1c6a99530d11fd5</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[珀西瓦尔·埃弗雷特 · 上海三联书店 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>疯人院纪事</title>
     <link>https://book.douban.com/subject/38994734/</link>
@@ -312,48 +354,6 @@
     <guid isPermaLink="false">h:9deb75a3ae1eb80d</guid>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[朴婉绪 · 上海书店出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>魔法使いの構想形而 -Witch on the Holy Night complete material-</title>
-    <link>https://openlibrary.org/works/OL47035815W</link>
-    <guid isPermaLink="false">isbn:9784041177334</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[Type-Moon · KADOKAWA · 2027-03-31]]></description>
-  </item>
-  <item>
-    <title>余下的，便是我的余生</title>
-    <link>https://book.douban.com/subject/38591488/</link>
-    <guid isPermaLink="false">h:f2d37c3d37475e51</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[亚历山大·黑蒙 · 上海人民出版社 · 2026-12-01]]></description>
-  </item>
-  <item>
-    <title>彼岸过后</title>
-    <link>https://book.douban.com/subject/38990623/</link>
-    <guid isPermaLink="false">h:18206ce7f4c58869</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[夏目漱石 · 湖南文艺出版社 · 2026-11-15]]></description>
-  </item>
-  <item>
-    <title>鼻腚诗社：万松浦·山海同文丛书</title>
-    <link>https://book.douban.com/subject/38938149/</link>
-    <guid isPermaLink="false">h:78c9476be5005aa0</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[袁劲梅 · 山东文艺出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>Epsilon 並非零</title>
-    <link>https://book.douban.com/subject/39014948/</link>
-    <guid isPermaLink="false">h:8f81a57126b53206</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[黃碧雲 · 天地圖書有限公司 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>胡狼嗥叫的地方</title>
-    <link>https://book.douban.com/subject/38561908/</link>
-    <guid isPermaLink="false">h:db3fcb1107c0f90b</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[阿摩司·奥兹 · 人民文学出版社 · 2026-11-01]]></description>
   </item>
 </channel>
 </rss>
