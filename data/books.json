@@ -1,7 +1,96 @@
 {
- "updated": "2026-12-23T23:13:48+00:00",
- "count": 579,
+ "updated": "2026-12-24T23:04:47+00:00",
+ "count": 582,
  "books": [
+  {
+   "id": "h:e345fcf39ffb78f0",
+   "title": "深空探测小史：一部未完待续的人类“走出地球”奋斗史",
+   "subtitle": "",
+   "authors": [
+    "凯莱布·沙夫"
+   ],
+   "publisher": "中信出版社",
+   "categories": [],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35688970.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38676351/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [],
+    "publishers": [
+     "中信出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "h:e9f00e98910ba9d6",
+   "title": "半农书翰",
+   "subtitle": "",
+   "authors": [
+    "刘半农"
+   ],
+   "publisher": "商务印书馆",
+   "categories": [
+    "文学"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img2.doubanio.com/view/subject/s/public/s35785031.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38520539/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "商务印书馆"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "isbn:9798141066429",
+   "title": "The AI SEO Playbook",
+   "subtitle": "",
+   "authors": [
+    "Graciano Mora"
+   ],
+   "publisher": "Independently published",
+   "categories": [
+    "Search engine optimization",
+    "Artificial intelligence",
+    "Web marketing"
+   ],
+   "published": "2026-01-01",
+   "isbn13": "9798141066429",
+   "cover": "https://covers.openlibrary.org/b/id/15776424-M.jpg",
+   "description": "",
+   "language": null,
+   "url": "https://openlibrary.org/works/OL47400373W",
+   "sources": [
+    "open_library"
+   ],
+   "matched": {
+    "categories": [
+     "optimization"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-24"
+  },
   {
    "id": "h:4b87c6ef9c89452a",
    "title": "恒河花海",

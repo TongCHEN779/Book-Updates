@@ -4,7 +4,28 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Wed, 23 Dec 2026 23:13:48 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 23:04:47 +0000</lastBuildDate>
+  <item>
+    <title>深空探测小史：一部未完待续的人类“走出地球”奋斗史</title>
+    <link>https://book.douban.com/subject/38676351/</link>
+    <guid isPermaLink="false">h:e345fcf39ffb78f0</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[凯莱布·沙夫 · 中信出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>半农书翰</title>
+    <link>https://book.douban.com/subject/38520539/</link>
+    <guid isPermaLink="false">h:e9f00e98910ba9d6</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[刘半农 · 商务印书馆 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>The AI SEO Playbook</title>
+    <link>https://openlibrary.org/works/OL47400373W</link>
+    <guid isPermaLink="false">isbn:9798141066429</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[Graciano Mora · Independently published · 2026-01-01]]></description>
+  </item>
   <item>
     <title>恒河花海</title>
     <link>https://book.douban.com/subject/38557288/</link>
@@ -333,27 +354,6 @@
     <guid isPermaLink="false">h:fec7f08d4c678cf1</guid>
     <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[许宏 · 生活·读书·新知三联书店 · 2026-10-01]]></description>
-  </item>
-  <item>
-    <title>North Stars of Emancipation</title>
-    <link>https://openlibrary.org/works/OL47125482W</link>
-    <guid isPermaLink="false">isbn:9780262053280</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[Antonio Roman-Alcalá · The MIT Press · 2026-07-14]]></description>
-  </item>
-  <item>
-    <title>不适之地</title>
-    <link>https://book.douban.com/subject/38560468/</link>
-    <guid isPermaLink="false">h:eb1bfb3be88e384d</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[裘帕·拉希莉 · 浙江文艺出版社 · 2026-12-01]]></description>
-  </item>
-  <item>
-    <title>世上的那些美好</title>
-    <link>https://book.douban.com/subject/38213821/</link>
-    <guid isPermaLink="false">h:9deb75a3ae1eb80d</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[朴婉绪 · 上海书店出版社 · 2026-11-01]]></description>
   </item>
 </channel>
 </rss>

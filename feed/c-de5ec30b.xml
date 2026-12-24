@@ -4,7 +4,14 @@
   <title>New Books · 文学</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Wed, 23 Dec 2026 23:13:48 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 23:04:47 +0000</lastBuildDate>
+  <item>
+    <title>半农书翰</title>
+    <link>https://book.douban.com/subject/38520539/</link>
+    <guid isPermaLink="false">h:e9f00e98910ba9d6</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[刘半农 · 商务印书馆 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>恒河花海</title>
     <link>https://book.douban.com/subject/38557288/</link>
@@ -347,13 +354,6 @@
     <guid isPermaLink="false">h:76dde0c5719eb423</guid>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[赫尔曼·梅尔维尔 · 湖南文艺出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>阿耆尼</title>
-    <link>https://book.douban.com/subject/37562584/</link>
-    <guid isPermaLink="false">h:1321f1580ce4d141</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[张玲玲 · 中国工人出版社 · 2026-10-01]]></description>
   </item>
 </channel>
 </rss>
