@@ -4,7 +4,42 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Thu, 24 Dec 2026 23:04:47 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 23:04:04 +0000</lastBuildDate>
+  <item>
+    <title>野棕榈</title>
+    <link>https://book.douban.com/subject/39049745/</link>
+    <guid isPermaLink="false">h:092b1c06c543d1d9</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[威廉·福克纳 · 岳麓书社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>宛如苦橙</title>
+    <link>https://book.douban.com/subject/38995360/</link>
+    <guid isPermaLink="false">h:2c8d6e510817c6fb</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[米莱娜·帕尔明特里 · 重庆出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>敲堡垒</title>
+    <link>https://book.douban.com/subject/39015262/</link>
+    <guid isPermaLink="false">h:e43eae0a86325a43</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[王一通 · 新星出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>胡桃木农场笔记</title>
+    <link>https://book.douban.com/subject/38926072/</link>
+    <guid isPermaLink="false">h:c5a41ea9724f4305</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[罗杰·迪金 · 海峡书局 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>作家论</title>
+    <link>https://book.douban.com/subject/38936841/</link>
+    <guid isPermaLink="false">h:77474e15b1d72046</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[三岛由纪夫 · 上海三联书店 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>深空探测小史：一部未完待续的人类“走出地球”奋斗史</title>
     <link>https://book.douban.com/subject/38676351/</link>
@@ -319,41 +354,6 @@
     <guid isPermaLink="false">h:8be0760eea6c4c67</guid>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[詹姆斯·亚飞 · 浙江文艺出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>保星的语言</title>
-    <link>https://book.douban.com/subject/38672274/</link>
-    <guid isPermaLink="false">h:e635c6837193a598</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[杰克·万斯 · 新星出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>恩菲里奥</title>
-    <link>https://book.douban.com/subject/38672273/</link>
-    <guid isPermaLink="false">h:43ee7bd9f7a33a8f</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[杰克·万斯 · 新星出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>科里丰的领地</title>
-    <link>https://book.douban.com/subject/38672276/</link>
-    <guid isPermaLink="false">h:0281771c6b0ea92d</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[杰克·万斯 · 新星出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>心物件</title>
-    <link>https://book.douban.com/subject/38676732/</link>
-    <guid isPermaLink="false">h:d6134aacc52dae9b</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[孙哲 · 上海译文出版社 · 2027-01-01]]></description>
-  </item>
-  <item>
-    <title>发现与推理：考古队长亲历记</title>
-    <link>https://book.douban.com/subject/38615290/</link>
-    <guid isPermaLink="false">h:fec7f08d4c678cf1</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[许宏 · 生活·读书·新知三联书店 · 2026-10-01]]></description>
   </item>
 </channel>
 </rss>

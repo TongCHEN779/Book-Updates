@@ -4,7 +4,42 @@
   <title>New Books · 文学</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Thu, 24 Dec 2026 23:04:47 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 23:04:04 +0000</lastBuildDate>
+  <item>
+    <title>野棕榈</title>
+    <link>https://book.douban.com/subject/39049745/</link>
+    <guid isPermaLink="false">h:092b1c06c543d1d9</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[威廉·福克纳 · 岳麓书社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>宛如苦橙</title>
+    <link>https://book.douban.com/subject/38995360/</link>
+    <guid isPermaLink="false">h:2c8d6e510817c6fb</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[米莱娜·帕尔明特里 · 重庆出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>敲堡垒</title>
+    <link>https://book.douban.com/subject/39015262/</link>
+    <guid isPermaLink="false">h:e43eae0a86325a43</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[王一通 · 新星出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>胡桃木农场笔记</title>
+    <link>https://book.douban.com/subject/38926072/</link>
+    <guid isPermaLink="false">h:c5a41ea9724f4305</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[罗杰·迪金 · 海峡书局 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>作家论</title>
+    <link>https://book.douban.com/subject/38936841/</link>
+    <guid isPermaLink="false">h:77474e15b1d72046</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[三岛由纪夫 · 上海三联书店 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>半农书翰</title>
     <link>https://book.douban.com/subject/38520539/</link>
@@ -319,41 +354,6 @@
     <guid isPermaLink="false">h:a5c1fcf6aaca4aeb</guid>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[孙一圣 · 广西师范大学出版社 · 2026-12-01]]></description>
-  </item>
-  <item>
-    <title>风景与风景</title>
-    <link>https://book.douban.com/subject/38910309/</link>
-    <guid isPermaLink="false">h:34e791e819f08e69</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[杰拉尔德·穆南 · 中国工人出版社 · 2026-12-01]]></description>
-  </item>
-  <item>
-    <title>十种卡夫卡</title>
-    <link>https://book.douban.com/subject/38910525/</link>
-    <guid isPermaLink="false">h:887614ee7a105397</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[马伊亚·赫鲁什卡 · 上海文艺出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>世界的心已是一团不灭的火：罗马尼亚当代抒情诗选</title>
-    <link>https://book.douban.com/subject/38995327/</link>
-    <guid isPermaLink="false">h:72cfafdec9a9a9f6</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[卢齐安·布拉加 等 · 花城出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>我失去了后山</title>
-    <link>https://book.douban.com/subject/38540780/</link>
-    <guid isPermaLink="false">h:8156a5354724d42e</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[朴婉绪 · 上海书店出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>白鲸：插图口袋本</title>
-    <link>https://book.douban.com/subject/38540656/</link>
-    <guid isPermaLink="false">h:76dde0c5719eb423</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[赫尔曼·梅尔维尔 · 湖南文艺出版社 · 2026-11-01]]></description>
   </item>
 </channel>
 </rss>

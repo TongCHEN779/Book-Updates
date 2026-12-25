@@ -1,7 +1,152 @@
 {
- "updated": "2026-12-24T23:04:47+00:00",
- "count": 582,
+ "updated": "2026-12-25T23:04:04+00:00",
+ "count": 587,
  "books": [
+  {
+   "id": "h:092b1c06c543d1d9",
+   "title": "野棕榈",
+   "subtitle": "",
+   "authors": [
+    "威廉·福克纳"
+   ],
+   "publisher": "岳麓书社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35714086.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/39049745/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "h:2c8d6e510817c6fb",
+   "title": "宛如苦橙",
+   "subtitle": "",
+   "authors": [
+    "米莱娜·帕尔明特里"
+   ],
+   "publisher": "重庆出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img2.doubanio.com/view/subject/s/public/s35716091.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38995360/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "h:e43eae0a86325a43",
+   "title": "敲堡垒",
+   "subtitle": "",
+   "authors": [
+    "王一通"
+   ],
+   "publisher": "新星出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35789882.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/39015262/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "h:c5a41ea9724f4305",
+   "title": "胡桃木农场笔记",
+   "subtitle": "",
+   "authors": [
+    "罗杰·迪金"
+   ],
+   "publisher": "海峡书局",
+   "categories": [
+    "文学"
+   ],
+   "published": "2026-12-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35709946.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38926072/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "h:77474e15b1d72046",
+   "title": "作家论",
+   "subtitle": "",
+   "authors": [
+    "三岛由纪夫"
+   ],
+   "publisher": "上海三联书店",
+   "categories": [
+    "文学"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img2.doubanio.com/view/subject/s/public/s35754131.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38936841/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-25"
+  },
   {
    "id": "h:e345fcf39ffb78f0",
    "title": "深空探测小史：一部未完待续的人类“走出地球”奋斗史",
