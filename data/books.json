@@ -1,7 +1,65 @@
 {
- "updated": "2026-12-25T23:04:04+00:00",
- "count": 587,
+ "updated": "2026-12-26T22:02:22+00:00",
+ "count": 589,
  "books": [
+  {
+   "id": "h:cf44eac3384b6c01",
+   "title": "离家",
+   "subtitle": "",
+   "authors": [
+    "司屠"
+   ],
+   "publisher": "广西师范大学出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-12-01",
+   "isbn13": null,
+   "cover": "https://img2.doubanio.com/view/subject/s/public/s35711261.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/39061988/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "h:fd42c36a862a1d45",
+   "title": "鼻腚诗社",
+   "subtitle": "",
+   "authors": [
+    "袁劲梅"
+   ],
+   "publisher": "山东文艺出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35727492.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38938149/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-26"
+  },
   {
    "id": "h:092b1c06c543d1d9",
    "title": "野棕榈",

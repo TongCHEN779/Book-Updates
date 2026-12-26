@@ -4,7 +4,21 @@
   <title>New Books · 文学</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Fri, 25 Dec 2026 23:04:04 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 22:02:22 +0000</lastBuildDate>
+  <item>
+    <title>离家</title>
+    <link>https://book.douban.com/subject/39061988/</link>
+    <guid isPermaLink="false">h:cf44eac3384b6c01</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[司屠 · 广西师范大学出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>鼻腚诗社</title>
+    <link>https://book.douban.com/subject/38938149/</link>
+    <guid isPermaLink="false">h:fd42c36a862a1d45</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[袁劲梅 · 山东文艺出版社 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>野棕榈</title>
     <link>https://book.douban.com/subject/39049745/</link>
@@ -340,20 +354,6 @@
     <guid isPermaLink="false">h:444bc34c1561b062</guid>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[布鲁斯·斯特林 · 漓江出版社 · 2027-01-01]]></description>
-  </item>
-  <item>
-    <title>带孔F的初恋祭</title>
-    <link>https://book.douban.com/subject/38593545/</link>
-    <guid isPermaLink="false">h:76c6ca6b46045f78</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[多和田叶子 · 广西师范大学出版社 · 2026-12-15]]></description>
-  </item>
-  <item>
-    <title>过平原</title>
-    <link>https://book.douban.com/subject/39011892/</link>
-    <guid isPermaLink="false">h:a5c1fcf6aaca4aeb</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[孙一圣 · 广西师范大学出版社 · 2026-12-01]]></description>
   </item>
 </channel>
 </rss>
