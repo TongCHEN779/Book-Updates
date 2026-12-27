@@ -4,7 +4,35 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Sat, 26 Dec 2026 22:02:22 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 22:27:47 +0000</lastBuildDate>
+  <item>
+    <title>提奥多罗斯</title>
+    <link>https://book.douban.com/subject/38546023/</link>
+    <guid isPermaLink="false">h:3eec526f6ed640f3</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[米尔恰·克尔特雷斯库 · 广东人民出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>闭上眼睛</title>
+    <link>https://book.douban.com/subject/39014932/</link>
+    <guid isPermaLink="false">h:2b1bfafcdd8e8501</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[邓一光 · 人民文学出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>USA AI Olympiad Round 1 Study Guide</title>
+    <link>https://openlibrary.org/works/OL47467557W</link>
+    <guid isPermaLink="false">isbn:9781997026983</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[Synapse Academic Press · Synapse Academic Press · 2026-01-01]]></description>
+  </item>
+  <item>
+    <title>USA AI Olympiad Round 2 Study Guide</title>
+    <link>https://openlibrary.org/works/OL47467630W</link>
+    <guid isPermaLink="false">isbn:9781997026990</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[Synapse Academic Press · Synapse Academic Press · 2026-01-01]]></description>
+  </item>
   <item>
     <title>离家</title>
     <link>https://book.douban.com/subject/39061988/</link>
@@ -326,34 +354,6 @@
     <guid isPermaLink="false">h:fbf0771ae8840b49</guid>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[周琰 · 光启书局 · 2027-01-01]]></description>
-  </item>
-  <item>
-    <title>Book Direct in the Age of AI Search</title>
-    <link>https://openlibrary.org/works/OL47149858W</link>
-    <guid isPermaLink="false">isbn:9786253027193</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[Metehan Karataş · MK Yeni Medya · 2026-12-07]]></description>
-  </item>
-  <item>
-    <title>长风九万里</title>
-    <link>https://book.douban.com/subject/39022728/</link>
-    <guid isPermaLink="false">h:e39a938eba57e776</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[王凯 · 北京十月文艺出版社 · 2026-12-01]]></description>
-  </item>
-  <item>
-    <title>雨穴の家</title>
-    <link>https://book.douban.com/subject/38676860/</link>
-    <guid isPermaLink="false">h:cdf253a5840d251d</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[雨穴 · 双葉社 · 2026-11-13]]></description>
-  </item>
-  <item>
-    <title>容置疯狂：从精神分析角度理解精神病性的交流</title>
-    <link>https://book.douban.com/subject/38399940/</link>
-    <guid isPermaLink="false">h:89cb646b1f3c02c9</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[马库斯·埃文斯 · 商务印书馆 · 2026-11-01]]></description>
   </item>
 </channel>
 </rss>

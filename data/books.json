@@ -1,7 +1,134 @@
 {
- "updated": "2026-12-26T22:02:22+00:00",
- "count": 589,
+ "updated": "2026-12-27T22:27:47+00:00",
+ "count": 593,
  "books": [
+  {
+   "id": "h:3eec526f6ed640f3",
+   "title": "提奥多罗斯",
+   "subtitle": "",
+   "authors": [
+    "米尔恰·克尔特雷斯库"
+   ],
+   "publisher": "广东人民出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35719824.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38546023/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "h:2b1bfafcdd8e8501",
+   "title": "闭上眼睛",
+   "subtitle": "",
+   "authors": [
+    "邓一光"
+   ],
+   "publisher": "人民文学出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35707745.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/39014932/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "人民文学出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "isbn:9781997026983",
+   "title": "USA AI Olympiad Round 1 Study Guide",
+   "subtitle": "",
+   "authors": [
+    "Synapse Academic Press"
+   ],
+   "publisher": "Synapse Academic Press",
+   "categories": [
+    "Artificial intelligence",
+    "Machine learning",
+    "Python (Computer program language)",
+    "Competitions",
+    "Study guides"
+   ],
+   "published": "2026-01-01",
+   "isbn13": "9781997026983",
+   "cover": "https://covers.openlibrary.org/b/id/15777664-M.jpg",
+   "description": "",
+   "language": "eng",
+   "url": "https://openlibrary.org/works/OL47467557W",
+   "sources": [
+    "open_library"
+   ],
+   "matched": {
+    "categories": [
+     "machine learning"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "isbn:9781997026990",
+   "title": "USA AI Olympiad Round 2 Study Guide",
+   "subtitle": "",
+   "authors": [
+    "Synapse Academic Press"
+   ],
+   "publisher": "Synapse Academic Press",
+   "categories": [
+    "Artificial intelligence",
+    "Machine learning",
+    "Deep learning (Machine learning)",
+    "Competitions",
+    "Study guides"
+   ],
+   "published": "2026-01-01",
+   "isbn13": "9781997026990",
+   "cover": "https://covers.openlibrary.org/b/id/15777667-M.jpg",
+   "description": "",
+   "language": "eng",
+   "url": "https://openlibrary.org/works/OL47467630W",
+   "sources": [
+    "open_library"
+   ],
+   "matched": {
+    "categories": [
+     "machine learning",
+     "deep learning"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-27"
+  },
   {
    "id": "h:cf44eac3384b6c01",
    "title": "离家",
