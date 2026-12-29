@@ -1,7 +1,96 @@
 {
- "updated": "2026-12-27T22:27:47+00:00",
- "count": 593,
+ "updated": "2026-12-29T01:59:49+00:00",
+ "count": 596,
  "books": [
+  {
+   "id": "h:463a19f1ea64f5fd",
+   "title": "你也是外星人吗？",
+   "subtitle": "",
+   "authors": [
+    "上坂亚由美"
+   ],
+   "publisher": "广西师范大学出版社",
+   "categories": [
+    "文学"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35780324.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38635948/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "h:d172939341fe46af",
+   "title": "天堂之梯：吉米·佩奇与齐柏林飞艇",
+   "subtitle": "",
+   "authors": [
+    "布莱德·托林斯基"
+   ],
+   "publisher": "上海三联书店",
+   "categories": [
+    "艺术设计"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35748888.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38632566/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "艺术"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "h:7c4b663e2f12414b",
+   "title": "罗马之春",
+   "subtitle": "",
+   "authors": [
+    "田纳西·威廉斯"
+   ],
+   "publisher": "上海译文出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35657082.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38674005/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "上海译文出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-29"
+  },
   {
    "id": "h:3eec526f6ed640f3",
    "title": "提奥多罗斯",

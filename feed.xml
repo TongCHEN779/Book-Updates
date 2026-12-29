@@ -4,7 +4,28 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Sun, 27 Dec 2026 22:27:47 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 01:59:49 +0000</lastBuildDate>
+  <item>
+    <title>你也是外星人吗？</title>
+    <link>https://book.douban.com/subject/38635948/</link>
+    <guid isPermaLink="false">h:463a19f1ea64f5fd</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[上坂亚由美 · 广西师范大学出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>天堂之梯：吉米·佩奇与齐柏林飞艇</title>
+    <link>https://book.douban.com/subject/38632566/</link>
+    <guid isPermaLink="false">h:d172939341fe46af</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[布莱德·托林斯基 · 上海三联书店 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>罗马之春</title>
+    <link>https://book.douban.com/subject/38674005/</link>
+    <guid isPermaLink="false">h:7c4b663e2f12414b</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[田纳西·威廉斯 · 上海译文出版社 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>提奥多罗斯</title>
     <link>https://book.douban.com/subject/38546023/</link>
@@ -333,27 +354,6 @@
     <guid isPermaLink="false">h:cdf96190f52cb3d8</guid>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[斯特凡·茨威格 · 上海译文出版社 · 2026-11-20]]></description>
-  </item>
-  <item>
-    <title>《论语》的形成：出土文献孔子语录研究</title>
-    <link>https://book.douban.com/subject/39006245/</link>
-    <guid isPermaLink="false">h:a627bfb349e01e98</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[未知作者 · 中华书局 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>Esopo fabuloso</title>
-    <link>https://openlibrary.org/works/OL47153544W</link>
-    <guid isPermaLink="false">isbn:9786597663415</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[Daniel Kondo, Adriana Fernandes · Escarlate · 2027-01-26]]></description>
-  </item>
-  <item>
-    <title>植物猎人的种子袋</title>
-    <link>https://book.douban.com/subject/38672119/</link>
-    <guid isPermaLink="false">h:fbf0771ae8840b49</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[周琰 · 光启书局 · 2027-01-01]]></description>
   </item>
 </channel>
 </rss>

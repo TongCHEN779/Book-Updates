@@ -4,7 +4,21 @@
   <title>New Books · 文学</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Sun, 27 Dec 2026 22:27:47 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 01:59:49 +0000</lastBuildDate>
+  <item>
+    <title>你也是外星人吗？</title>
+    <link>https://book.douban.com/subject/38635948/</link>
+    <guid isPermaLink="false">h:463a19f1ea64f5fd</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[上坂亚由美 · 广西师范大学出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>罗马之春</title>
+    <link>https://book.douban.com/subject/38674005/</link>
+    <guid isPermaLink="false">h:7c4b663e2f12414b</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[田纳西·威廉斯 · 上海译文出版社 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>提奥多罗斯</title>
     <link>https://book.douban.com/subject/38546023/</link>
@@ -340,20 +354,6 @@
     <guid isPermaLink="false">h:8f81a57126b53206</guid>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[黃碧雲 · 天地圖書有限公司 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>胡狼嗥叫的地方</title>
-    <link>https://book.douban.com/subject/38561908/</link>
-    <guid isPermaLink="false">h:db3fcb1107c0f90b</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[阿摩司·奥兹 · 人民文学出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>雪茫危机</title>
-    <link>https://book.douban.com/subject/37564967/</link>
-    <guid isPermaLink="false">h:2cf1af8a0e1d5b3b</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[真保裕一 · 北京时代华文书局 · 2027-01-01]]></description>
   </item>
 </channel>
 </rss>
