@@ -4,7 +4,14 @@
   <title>New Books · optimization</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Tue, 29 Dec 2026 01:59:49 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 23:47:00 +0000</lastBuildDate>
+  <item>
+    <title>The Beginner's Guide to AEO</title>
+    <link>https://openlibrary.org/works/OL47516616W</link>
+    <guid isPermaLink="false">h:4233fd3efb17b5ab</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[Yaswanth Kumar · Loops Digital · 2027-01-01]]></description>
+  </item>
   <item>
     <title>The AI SEO Playbook</title>
     <link>https://openlibrary.org/works/OL47400373W</link>

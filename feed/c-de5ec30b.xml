@@ -4,7 +4,7 @@
   <title>New Books · 文学</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Tue, 29 Dec 2026 01:59:49 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 23:47:00 +0000</lastBuildDate>
   <item>
     <title>你也是外星人吗？</title>
     <link>https://book.douban.com/subject/38635948/</link>
@@ -13,11 +13,39 @@
     <description><![CDATA[上坂亚由美 · 广西师范大学出版社 · 2027-01-01]]></description>
   </item>
   <item>
+    <title>爱欲苦甜</title>
+    <link>https://book.douban.com/subject/38175819/</link>
+    <guid isPermaLink="false">h:4e82bce96e40e6d9</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[安妮·卡森 · 译林出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>2026年中国悬疑推理小说精选</title>
+    <link>https://book.douban.com/subject/39088823/</link>
+    <guid isPermaLink="false">h:ecef23ff5fc5b547</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[刘铭讽 · 长江文艺出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
     <title>罗马之春</title>
     <link>https://book.douban.com/subject/38674005/</link>
     <guid isPermaLink="false">h:7c4b663e2f12414b</guid>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[田纳西·威廉斯 · 上海译文出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>好女孩的谋杀调查报告</title>
+    <link>https://book.douban.com/subject/37866617/</link>
+    <guid isPermaLink="false">h:5493eb9f8f401230</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[霍莉·杰克逊 · 北京联合出版公司 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>莫称之为夜晚</title>
+    <link>https://book.douban.com/subject/38561904/</link>
+    <guid isPermaLink="false">h:93aedaf07fcfef66</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[阿摩司·奥兹 · 人民文学出版社 · 2026-11-01]]></description>
   </item>
   <item>
     <title>提奥多罗斯</title>
@@ -326,34 +354,6 @@
     <guid isPermaLink="false">h:9deb75a3ae1eb80d</guid>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[朴婉绪 · 上海书店出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>余下的，便是我的余生</title>
-    <link>https://book.douban.com/subject/38591488/</link>
-    <guid isPermaLink="false">h:f2d37c3d37475e51</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[亚历山大·黑蒙 · 上海人民出版社 · 2026-12-01]]></description>
-  </item>
-  <item>
-    <title>彼岸过后</title>
-    <link>https://book.douban.com/subject/38990623/</link>
-    <guid isPermaLink="false">h:18206ce7f4c58869</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[夏目漱石 · 湖南文艺出版社 · 2026-11-15]]></description>
-  </item>
-  <item>
-    <title>鼻腚诗社：万松浦·山海同文丛书</title>
-    <link>https://book.douban.com/subject/38938149/</link>
-    <guid isPermaLink="false">h:78c9476be5005aa0</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[袁劲梅 · 山东文艺出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>Epsilon 並非零</title>
-    <link>https://book.douban.com/subject/39014948/</link>
-    <guid isPermaLink="false">h:8f81a57126b53206</guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[黃碧雲 · 天地圖書有限公司 · 2026-11-01]]></description>
   </item>
 </channel>
 </rss>

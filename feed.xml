@@ -4,7 +4,7 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Tue, 29 Dec 2026 01:59:49 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 23:47:00 +0000</lastBuildDate>
   <item>
     <title>你也是外星人吗？</title>
     <link>https://book.douban.com/subject/38635948/</link>
@@ -20,11 +20,60 @@
     <description><![CDATA[布莱德·托林斯基 · 上海三联书店 · 2027-01-01]]></description>
   </item>
   <item>
+    <title>爱欲苦甜</title>
+    <link>https://book.douban.com/subject/38175819/</link>
+    <guid isPermaLink="false">h:4e82bce96e40e6d9</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[安妮·卡森 · 译林出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>2026年中国悬疑推理小说精选</title>
+    <link>https://book.douban.com/subject/39088823/</link>
+    <guid isPermaLink="false">h:ecef23ff5fc5b547</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[刘铭讽 · 长江文艺出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>The Beginner's Guide to AEO</title>
+    <link>https://openlibrary.org/works/OL47516616W</link>
+    <guid isPermaLink="false">h:4233fd3efb17b5ab</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[Yaswanth Kumar · Loops Digital · 2027-01-01]]></description>
+  </item>
+  <item>
     <title>罗马之春</title>
     <link>https://book.douban.com/subject/38674005/</link>
     <guid isPermaLink="false">h:7c4b663e2f12414b</guid>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[田纳西·威廉斯 · 上海译文出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>好女孩的谋杀调查报告</title>
+    <link>https://book.douban.com/subject/37866617/</link>
+    <guid isPermaLink="false">h:5493eb9f8f401230</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[霍莉·杰克逊 · 北京联合出版公司 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>莫称之为夜晚</title>
+    <link>https://book.douban.com/subject/38561904/</link>
+    <guid isPermaLink="false">h:93aedaf07fcfef66</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[阿摩司·奥兹 · 人民文学出版社 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>The Principles of Large Language Models</title>
+    <link>https://openlibrary.org/works/OL47515192W</link>
+    <guid isPermaLink="false">isbn:9798171309985</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[George Chu · Independently published · 2026-09-02]]></description>
+  </item>
+  <item>
+    <title>Machine Learning</title>
+    <link>https://openlibrary.org/works/OL47515116W</link>
+    <guid isPermaLink="false">isbn:9798170155910</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[George Chu · Independently published · 2026-08-28]]></description>
   </item>
   <item>
     <title>提奥多罗斯</title>
@@ -305,55 +354,6 @@
     <guid isPermaLink="false">h:5a99d11835fd5916</guid>
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[凯文·巴里 · 上海人民出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>恶意之山</title>
-    <link>https://book.douban.com/subject/38561906/</link>
-    <guid isPermaLink="false">h:59d8f63111824ddf</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[阿摩司·奥兹 · 人民文学出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>马格利特的思想实验室</title>
-    <link>https://book.douban.com/subject/38993261/</link>
-    <guid isPermaLink="false">h:b1f33a1dd5fae93a</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[格扎维埃·卡诺纳 · 四川美术出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>妈语</title>
-    <link>https://book.douban.com/subject/39060322/</link>
-    <guid isPermaLink="false">h:f30c41b9482029b9</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[徐晴 · 人民文学出版社 · 2027-01-01]]></description>
-  </item>
-  <item>
-    <title>金庸的两个世界</title>
-    <link>https://book.douban.com/subject/38642715/</link>
-    <guid isPermaLink="false">h:f0b6cc816dccc264</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[李怀宇 · 四川人民出版社 · 2027-01-01]]></description>
-  </item>
-  <item>
-    <title>天生胆小鬼</title>
-    <link>https://book.douban.com/subject/38925872/</link>
-    <guid isPermaLink="false">h:40cdf30af986edfb</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[金原瞳 · 中信出版社 · 2026-12-01]]></description>
-  </item>
-  <item>
-    <title>明河与暗流：中国现代著名作家的藏书与文学世界</title>
-    <link>https://book.douban.com/subject/39088330/</link>
-    <guid isPermaLink="false">h:39e62b19b7e463a4</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[张鸿声 · 生活·读书·新知三联书店 · 2026-12-01]]></description>
-  </item>
-  <item>
-    <title>与魔的搏斗：荷尔德林、克莱斯特、尼采</title>
-    <link>https://book.douban.com/subject/38676224/</link>
-    <guid isPermaLink="false">h:cdf96190f52cb3d8</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[斯特凡·茨威格 · 上海译文出版社 · 2026-11-20]]></description>
   </item>
 </channel>
 </rss>

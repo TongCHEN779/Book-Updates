@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T01:59:49+00:00",
- "count": 596,
+ "updated": "2026-12-29T23:47:00+00:00",
+ "count": 603,
  "books": [
   {
    "id": "h:463a19f1ea64f5fd",
@@ -61,6 +61,96 @@
    "first_seen": "2026-12-29"
   },
   {
+   "id": "h:4e82bce96e40e6d9",
+   "title": "爱欲苦甜",
+   "subtitle": "",
+   "authors": [
+    "安妮·卡森"
+   ],
+   "publisher": "译林出版社",
+   "categories": [
+    "文学"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35756534.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38175819/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "h:ecef23ff5fc5b547",
+   "title": "2026年中国悬疑推理小说精选",
+   "subtitle": "",
+   "authors": [
+    "刘铭讽"
+   ],
+   "publisher": "长江文艺出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35792622.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/39088823/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "h:4233fd3efb17b5ab",
+   "title": "The Beginner's Guide to AEO",
+   "subtitle": "",
+   "authors": [
+    "Yaswanth Kumar"
+   ],
+   "publisher": "Loops Digital",
+   "categories": [
+    "AEO",
+    "answer engine optimization",
+    "AI search",
+    "digital marketing."
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://covers.openlibrary.org/b/id/15778561-M.jpg",
+   "description": "",
+   "language": "eng",
+   "url": "https://openlibrary.org/works/OL47516616W",
+   "sources": [
+    "open_library"
+   ],
+   "matched": {
+    "categories": [
+     "optimization"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-29"
+  },
+  {
    "id": "h:7c4b663e2f12414b",
    "title": "罗马之春",
    "subtitle": "",
@@ -87,6 +177,127 @@
     "publishers": [
      "上海译文出版社"
     ],
+    "authors": []
+   },
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "h:5493eb9f8f401230",
+   "title": "好女孩的谋杀调查报告",
+   "subtitle": "",
+   "authors": [
+    "霍莉·杰克逊"
+   ],
+   "publisher": "北京联合出版公司",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img9.doubanio.com/view/subject/s/public/s35579746.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/37866617/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "h:93aedaf07fcfef66",
+   "title": "莫称之为夜晚",
+   "subtitle": "",
+   "authors": [
+    "阿摩司·奥兹"
+   ],
+   "publisher": "人民文学出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35581739.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38561904/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "人民文学出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "isbn:9798171309985",
+   "title": "The Principles of Large Language Models",
+   "subtitle": "",
+   "authors": [
+    "George Chu"
+   ],
+   "publisher": "Independently published",
+   "categories": [
+    "Large language models",
+    "Machine learning",
+    "Computer science"
+   ],
+   "published": "2026-09-02",
+   "isbn13": "9798171309985",
+   "cover": "",
+   "description": "",
+   "language": "eng",
+   "url": "https://openlibrary.org/works/OL47515192W",
+   "sources": [
+    "open_library"
+   ],
+   "matched": {
+    "categories": [
+     "machine learning"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "isbn:9798170155910",
+   "title": "Machine Learning",
+   "subtitle": "From Principles to Applications",
+   "authors": [
+    "George Chu"
+   ],
+   "publisher": "Independently published",
+   "categories": [
+    "Machine learning",
+    "Computer science"
+   ],
+   "published": "2026-08-28",
+   "isbn13": "9798170155910",
+   "cover": "",
+   "description": "",
+   "language": "eng",
+   "url": "https://openlibrary.org/works/OL47515116W",
+   "sources": [
+    "open_library"
+   ],
+   "matched": {
+    "categories": [
+     "machine learning"
+    ],
+    "publishers": [],
     "authors": []
    },
    "first_seen": "2026-12-29"
@@ -1526,7 +1737,10 @@
     "Children’s literature",
     "Social media",
     "Technology",
-    "Animals"
+    "Animals",
+    "Fábulas brasileiras",
+    "Literatura infantojuvenil brasileira",
+    "Redes sociais"
    ],
    "published": "2027-01-26",
    "isbn13": "9786597663415",
