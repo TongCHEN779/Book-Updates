@@ -4,7 +4,21 @@
   <title>New Books · 文学</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Tue, 29 Dec 2026 23:47:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 23:45:53 +0000</lastBuildDate>
+  <item>
+    <title>假面人生</title>
+    <link>https://book.douban.com/subject/39034632/</link>
+    <guid isPermaLink="false">h:393d0076a9d11b86</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[东野圭吾 · 新星出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>三孔桥</title>
+    <link>https://book.douban.com/subject/38676232/</link>
+    <guid isPermaLink="false">h:f991cae3245d98c3</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[伊斯玛依尔·卡达莱 · 上海译文出版社 · 2026-11-20]]></description>
+  </item>
   <item>
     <title>你也是外星人吗？</title>
     <link>https://book.douban.com/subject/38635948/</link>
@@ -340,20 +354,6 @@
     <guid isPermaLink="false">h:0281771c6b0ea92d</guid>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[杰克·万斯 · 新星出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>不适之地</title>
-    <link>https://book.douban.com/subject/38560468/</link>
-    <guid isPermaLink="false">h:eb1bfb3be88e384d</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[裘帕·拉希莉 · 浙江文艺出版社 · 2026-12-01]]></description>
-  </item>
-  <item>
-    <title>世上的那些美好</title>
-    <link>https://book.douban.com/subject/38213821/</link>
-    <guid isPermaLink="false">h:9deb75a3ae1eb80d</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[朴婉绪 · 上海书店出版社 · 2026-11-01]]></description>
   </item>
 </channel>
 </rss>

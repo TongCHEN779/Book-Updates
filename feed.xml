@@ -4,7 +4,49 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Tue, 29 Dec 2026 23:47:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 23:45:53 +0000</lastBuildDate>
+  <item>
+    <title>假面人生</title>
+    <link>https://book.douban.com/subject/39034632/</link>
+    <guid isPermaLink="false">h:393d0076a9d11b86</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[东野圭吾 · 新星出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>伦敦的波希米亚：早期现代主义的社会景观</title>
+    <link>https://book.douban.com/subject/38560454/</link>
+    <guid isPermaLink="false">h:8d4f5b693c068404</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[彼得·布鲁克 · 南京大学出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>罗马治世：一个古典超级大国的战争与和平</title>
+    <link>https://book.douban.com/subject/38597208/</link>
+    <guid isPermaLink="false">h:66cff6093c6e3016</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[汤姆·霍兰 · 中信出版社 · 2026-12-20]]></description>
+  </item>
+  <item>
+    <title>荷园主人：八大山人的艺术与人生</title>
+    <link>https://book.douban.com/subject/39017375/</link>
+    <guid isPermaLink="false">h:2c712e583a69ab46</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[王方宇 · 上海书画出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>三孔桥</title>
+    <link>https://book.douban.com/subject/38676232/</link>
+    <guid isPermaLink="false">h:f991cae3245d98c3</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[伊斯玛依尔·卡达莱 · 上海译文出版社 · 2026-11-20]]></description>
+  </item>
+  <item>
+    <title>成为你自己：走向一种哲学人生</title>
+    <link>https://book.douban.com/subject/38913516/</link>
+    <guid isPermaLink="false">h:02d8893e4b0d0364</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[多里安·阿斯托尔 · 中信出版集团 · 2026-11-01]]></description>
+  </item>
   <item>
     <title>你也是外星人吗？</title>
     <link>https://book.douban.com/subject/38635948/</link>
@@ -312,48 +354,6 @@
     <guid isPermaLink="false">h:0fa60bc6afdd28ab</guid>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[香特尔·阿克曼 · 四川文艺出版社 · 2026-12-01]]></description>
-  </item>
-  <item>
-    <title>霍杜巴尔：卡雷尔·恰佩克哲学小说三部曲</title>
-    <link>https://book.douban.com/subject/38992551/</link>
-    <guid isPermaLink="false">h:477394dd0952c4d1</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[卡雷尔·恰佩克 · 花城出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>理解现代绘画</title>
-    <link>https://book.douban.com/subject/38676716/</link>
-    <guid isPermaLink="false">h:2a5b51d69a7097a5</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[赫伯特·里德 · 上海人民出版社 · 2026-12-01]]></description>
-  </item>
-  <item>
-    <title>祈祷落幕时</title>
-    <link>https://book.douban.com/subject/39107881/</link>
-    <guid isPermaLink="false">h:1a3c5a30fed8e180</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[东野圭吾 · 南海出版公司 · 2026-12-01]]></description>
-  </item>
-  <item>
-    <title>京都动画纵火案</title>
-    <link>https://book.douban.com/subject/38423926/</link>
-    <guid isPermaLink="false">h:3e264f48901172bd</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[日本《朝日新闻》采访组 · 中信出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>耻辱龛</title>
-    <link>https://book.douban.com/subject/38676718/</link>
-    <guid isPermaLink="false">h:e364f812fcf32769</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[伊斯玛依尔·卡达莱 · 上海译文出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>黑暗临岛</title>
-    <link>https://book.douban.com/subject/38645126/</link>
-    <guid isPermaLink="false">h:5a99d11835fd5916</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[凯文·巴里 · 上海人民出版社 · 2026-11-01]]></description>
   </item>
 </channel>
 </rss>

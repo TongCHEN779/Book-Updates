@@ -1,7 +1,179 @@
 {
- "updated": "2026-12-29T23:47:00+00:00",
- "count": 603,
+ "updated": "2026-12-30T23:45:53+00:00",
+ "count": 609,
  "books": [
+  {
+   "id": "h:393d0076a9d11b86",
+   "title": "假面人生",
+   "subtitle": "",
+   "authors": [
+    "东野圭吾"
+   ],
+   "publisher": "新星出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35796433.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/39034632/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "h:8d4f5b693c068404",
+   "title": "伦敦的波希米亚：早期现代主义的社会景观",
+   "subtitle": "",
+   "authors": [
+    "彼得·布鲁克"
+   ],
+   "publisher": "南京大学出版社",
+   "categories": [
+    "艺术设计"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35787322.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38560454/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "艺术"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "h:66cff6093c6e3016",
+   "title": "罗马治世：一个古典超级大国的战争与和平",
+   "subtitle": "",
+   "authors": [
+    "汤姆·霍兰"
+   ],
+   "publisher": "中信出版社",
+   "categories": [],
+   "published": "2026-12-20",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35746922.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38597208/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [],
+    "publishers": [
+     "中信出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "h:2c712e583a69ab46",
+   "title": "荷园主人：八大山人的艺术与人生",
+   "subtitle": "",
+   "authors": [
+    "王方宇"
+   ],
+   "publisher": "上海书画出版社",
+   "categories": [
+    "艺术设计"
+   ],
+   "published": "2026-12-01",
+   "isbn13": null,
+   "cover": "https://img2.doubanio.com/view/subject/s/public/s35760391.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/39017375/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "艺术"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "h:f991cae3245d98c3",
+   "title": "三孔桥",
+   "subtitle": "",
+   "authors": [
+    "伊斯玛依尔·卡达莱"
+   ],
+   "publisher": "上海译文出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-11-20",
+   "isbn13": null,
+   "cover": "https://img2.doubanio.com/view/subject/s/public/s35689071.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38676232/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "上海译文出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "h:02d8893e4b0d0364",
+   "title": "成为你自己：走向一种哲学人生",
+   "subtitle": "",
+   "authors": [
+    "多里安·阿斯托尔"
+   ],
+   "publisher": "中信出版集团",
+   "categories": [],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35720223.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38913516/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [],
+    "publishers": [
+     "中信出版集团"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-30"
+  },
   {
    "id": "h:463a19f1ea64f5fd",
    "title": "你也是外星人吗？",
