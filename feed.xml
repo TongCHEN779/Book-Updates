@@ -4,7 +4,42 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Wed, 30 Dec 2026 23:45:53 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 23:43:24 +0000</lastBuildDate>
+  <item>
+    <title>黎明的祈愿</title>
+    <link>https://book.douban.com/subject/38569224/</link>
+    <guid isPermaLink="false">h:c5d59399dd0872e4</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[鸦肆 · 江苏凤凰文艺出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>外婆的遗忘术：海岛灶上三代人</title>
+    <link>https://book.douban.com/subject/39102225/</link>
+    <guid isPermaLink="false">h:97e3ea16a2b51ca4</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[万顺章 · 北京联合出版公司 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>永恒的记忆</title>
+    <link>https://book.douban.com/subject/39005861/</link>
+    <guid isPermaLink="false">h:623a0e2011ec30cd</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[东野圭吾 · 湖南文艺出版社 · 2026-12-01]]></description>
+  </item>
+  <item>
+    <title>虚构的边际</title>
+    <link>https://book.douban.com/subject/38560417/</link>
+    <guid isPermaLink="false">h:97c5b235d2a53725</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[雅克·朗西埃 · 商务印书馆 · 2026-11-01]]></description>
+  </item>
+  <item>
+    <title>Applied Machine Learning Workbook</title>
+    <link>https://openlibrary.org/works/OL47552569W</link>
+    <guid isPermaLink="false">isbn:9798173368829</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[George Chu · Independently published · 2026-09-11]]></description>
+  </item>
   <item>
     <title>假面人生</title>
     <link>https://book.douban.com/subject/39034632/</link>
@@ -319,41 +354,6 @@
     <guid isPermaLink="false">h:767fcebfd5db13b5</guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[阿米塔夫·高希 · 浙江文艺出版社 · 2027-01-01]]></description>
-  </item>
-  <item>
-    <title>名门</title>
-    <link>https://book.douban.com/subject/38582254/</link>
-    <guid isPermaLink="false">h:c54392c8a0f721f1</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[科尔姆·托宾 · 中信出版社 · 2026-01-01]]></description>
-  </item>
-  <item>
-    <title>故土</title>
-    <link>https://book.douban.com/subject/39016345/</link>
-    <guid isPermaLink="false">h:26f24de68cba838e</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[布克哈德·比尔格 · 文汇出版社 · 2027-01-01]]></description>
-  </item>
-  <item>
-    <title>鲸歌</title>
-    <link>https://book.douban.com/subject/39040614/</link>
-    <guid isPermaLink="false">h:84d4e8a599fc8d7f</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[阮夕清 · 上海文艺出版社 · 2027-01-01]]></description>
-  </item>
-  <item>
-    <title>被噤声的音乐：肖斯塔科维奇和他的十五首弦乐四重奏</title>
-    <link>https://book.douban.com/subject/37835737/</link>
-    <guid isPermaLink="false">h:49cfa86f5b666509</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[温迪·莱塞（Wendy Lesser） · 江苏人民出版社 · 2027-01-01]]></description>
-  </item>
-  <item>
-    <title>布鲁塞尔一家人</title>
-    <link>https://book.douban.com/subject/38612553/</link>
-    <guid isPermaLink="false">h:0fa60bc6afdd28ab</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[香特尔·阿克曼 · 四川文艺出版社 · 2026-12-01]]></description>
   </item>
 </channel>
 </rss>

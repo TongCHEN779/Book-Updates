@@ -1,7 +1,151 @@
 {
- "updated": "2026-12-30T23:45:53+00:00",
- "count": 609,
+ "updated": "2026-12-31T23:43:24+00:00",
+ "count": 614,
  "books": [
+  {
+   "id": "h:c5d59399dd0872e4",
+   "title": "黎明的祈愿",
+   "subtitle": "",
+   "authors": [
+    "鸦肆"
+   ],
+   "publisher": "江苏凤凰文艺出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35781132.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38569224/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "h:97e3ea16a2b51ca4",
+   "title": "外婆的遗忘术：海岛灶上三代人",
+   "subtitle": "",
+   "authors": [
+    "万顺章"
+   ],
+   "publisher": "北京联合出版公司",
+   "categories": [
+    "小说"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35739557.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/39102225/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "h:623a0e2011ec30cd",
+   "title": "永恒的记忆",
+   "subtitle": "",
+   "authors": [
+    "东野圭吾"
+   ],
+   "publisher": "湖南文艺出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2026-12-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35796977.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/39005861/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "h:97c5b235d2a53725",
+   "title": "虚构的边际",
+   "subtitle": "",
+   "authors": [
+    "雅克·朗西埃"
+   ],
+   "publisher": "商务印书馆",
+   "categories": [],
+   "published": "2026-11-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35787559.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/38560417/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [],
+    "publishers": [
+     "商务印书馆"
+    ],
+    "authors": []
+   },
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "isbn:9798173368829",
+   "title": "Applied Machine Learning Workbook",
+   "subtitle": "",
+   "authors": [
+    "George Chu"
+   ],
+   "publisher": "Independently published",
+   "categories": [
+    "Machine learning",
+    "Computer science"
+   ],
+   "published": "2026-09-11",
+   "isbn13": "9798173368829",
+   "cover": "",
+   "description": "",
+   "language": "eng",
+   "url": "https://openlibrary.org/works/OL47552569W",
+   "sources": [
+    "open_library"
+   ],
+   "matched": {
+    "categories": [
+     "machine learning"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2026-12-31"
+  },
   {
    "id": "h:393d0076a9d11b86",
    "title": "假面人生",
@@ -40,7 +184,8 @@
    ],
    "publisher": "南京大学出版社",
    "categories": [
-    "艺术设计"
+    "艺术设计",
+    "文学"
    ],
    "published": "2027-01-01",
    "isbn13": null,
@@ -53,7 +198,8 @@
    ],
    "matched": {
     "categories": [
-     "艺术"
+     "艺术",
+     "文学"
     ],
     "publishers": [],
     "authors": []
@@ -302,7 +448,8 @@
     "AEO",
     "answer engine optimization",
     "AI search",
-    "digital marketing."
+    "digital marketing.",
+    "digital marketing"
    ],
    "published": "2027-01-01",
    "isbn13": null,

@@ -4,13 +4,41 @@
   <title>New Books · 文学</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Wed, 30 Dec 2026 23:45:53 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 23:43:24 +0000</lastBuildDate>
+  <item>
+    <title>黎明的祈愿</title>
+    <link>https://book.douban.com/subject/38569224/</link>
+    <guid isPermaLink="false">h:c5d59399dd0872e4</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[鸦肆 · 江苏凤凰文艺出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>外婆的遗忘术：海岛灶上三代人</title>
+    <link>https://book.douban.com/subject/39102225/</link>
+    <guid isPermaLink="false">h:97e3ea16a2b51ca4</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[万顺章 · 北京联合出版公司 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>永恒的记忆</title>
+    <link>https://book.douban.com/subject/39005861/</link>
+    <guid isPermaLink="false">h:623a0e2011ec30cd</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[东野圭吾 · 湖南文艺出版社 · 2026-12-01]]></description>
+  </item>
   <item>
     <title>假面人生</title>
     <link>https://book.douban.com/subject/39034632/</link>
     <guid isPermaLink="false">h:393d0076a9d11b86</guid>
     <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[东野圭吾 · 新星出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>伦敦的波希米亚：早期现代主义的社会景观</title>
+    <link>https://book.douban.com/subject/38560454/</link>
+    <guid isPermaLink="false">h:8d4f5b693c068404</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[彼得·布鲁克 · 南京大学出版社 · 2027-01-01]]></description>
   </item>
   <item>
     <title>三孔桥</title>
@@ -326,34 +354,6 @@
     <guid isPermaLink="false">h:cdf253a5840d251d</guid>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[雨穴 · 双葉社 · 2026-11-13]]></description>
-  </item>
-  <item>
-    <title>剧场奇案</title>
-    <link>https://book.douban.com/subject/38362468/</link>
-    <guid isPermaLink="false">h:8be0760eea6c4c67</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[詹姆斯·亚飞 · 浙江文艺出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>保星的语言</title>
-    <link>https://book.douban.com/subject/38672274/</link>
-    <guid isPermaLink="false">h:e635c6837193a598</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[杰克·万斯 · 新星出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>恩菲里奥</title>
-    <link>https://book.douban.com/subject/38672273/</link>
-    <guid isPermaLink="false">h:43ee7bd9f7a33a8f</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[杰克·万斯 · 新星出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>科里丰的领地</title>
-    <link>https://book.douban.com/subject/38672276/</link>
-    <guid isPermaLink="false">h:0281771c6b0ea92d</guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[杰克·万斯 · 新星出版社 · 2026-11-01]]></description>
   </item>
 </channel>
 </rss>
