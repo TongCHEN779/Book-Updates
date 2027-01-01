@@ -4,7 +4,35 @@
   <title>New Books Tracker</title>
   <link>./</link>
   <description>按类别 / 出版社 / 作者追踪的新书</description>
-  <lastBuildDate>Thu, 31 Dec 2026 23:43:24 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 23:51:10 +0000</lastBuildDate>
+  <item>
+    <title>观察者：笔记 1991—2001</title>
+    <link>https://book.douban.com/subject/39164324/</link>
+    <guid isPermaLink="false">h:f073921be7b6b649</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    <description><![CDATA[凯尔泰斯·伊姆雷 · 四川文艺出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>暗黑者：重逢</title>
+    <link>https://book.douban.com/subject/39007496/</link>
+    <guid isPermaLink="false">h:935a060935350cc0</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    <description><![CDATA[周浩晖 · 中信出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>别样书写：中国的文字与书法艺术</title>
+    <link>https://book.douban.com/subject/37930973/</link>
+    <guid isPermaLink="false">h:3caf50b0b37d0b54</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    <description><![CDATA[雷德侯 · 南京大学出版社 · 2027-01-01]]></description>
+  </item>
+  <item>
+    <title>Artificial Intelligence Made Simple</title>
+    <link>https://openlibrary.org/works/OL47559611W</link>
+    <guid isPermaLink="false">h:d4ab848393bfa76e</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    <description><![CDATA[Udaya Jeewan Mailwasagan · Amazon KDP · 2026-01-01]]></description>
+  </item>
   <item>
     <title>黎明的祈愿</title>
     <link>https://book.douban.com/subject/38569224/</link>
@@ -326,34 +354,6 @@
     <guid isPermaLink="false">h:d881c3e8e98e971e</guid>
     <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     <description><![CDATA[王帅 · 北京大学出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>半农书翰</title>
-    <link>https://book.douban.com/subject/38520539/</link>
-    <guid isPermaLink="false">h:e733d727eac1625d</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[刘半农 著 · 商务印书馆 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>三个畿尼</title>
-    <link>https://book.douban.com/subject/38672018/</link>
-    <guid isPermaLink="false">h:f1a8e78376191d92</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[弗吉尼亚·伍尔夫 · 上海译文出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>或许在别处</title>
-    <link>https://book.douban.com/subject/38561907/</link>
-    <guid isPermaLink="false">h:fa2615fbef929f55</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[阿摩司·奥兹 · 人民文学出版社 · 2026-11-01]]></description>
-  </item>
-  <item>
-    <title>烟河：朱鹭号三部曲（第二部）</title>
-    <link>https://book.douban.com/subject/38557289/</link>
-    <guid isPermaLink="false">h:767fcebfd5db13b5</guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[阿米塔夫·高希 · 浙江文艺出版社 · 2027-01-01]]></description>
   </item>
 </channel>
 </rss>

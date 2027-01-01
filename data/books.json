@@ -1,7 +1,128 @@
 {
- "updated": "2026-12-31T23:43:24+00:00",
- "count": 614,
+ "updated": "2027-01-01T23:51:10+00:00",
+ "count": 618,
  "books": [
+  {
+   "id": "h:f073921be7b6b649",
+   "title": "观察者：笔记 1991—2001",
+   "subtitle": "",
+   "authors": [
+    "凯尔泰斯·伊姆雷"
+   ],
+   "publisher": "四川文艺出版社",
+   "categories": [
+    "文学"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35793013.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/39164324/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "h:935a060935350cc0",
+   "title": "暗黑者：重逢",
+   "subtitle": "",
+   "authors": [
+    "周浩晖"
+   ],
+   "publisher": "中信出版社",
+   "categories": [
+    "小说"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img2.doubanio.com/view/subject/s/public/s35744031.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/39007496/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "文学"
+    ],
+    "publishers": [
+     "中信出版社"
+    ],
+    "authors": []
+   },
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "h:3caf50b0b37d0b54",
+   "title": "别样书写：中国的文字与书法艺术",
+   "subtitle": "",
+   "authors": [
+    "雷德侯"
+   ],
+   "publisher": "南京大学出版社",
+   "categories": [
+    "艺术设计"
+   ],
+   "published": "2027-01-01",
+   "isbn13": null,
+   "cover": "https://img3.doubanio.com/view/subject/s/public/s35787343.jpg",
+   "description": "",
+   "language": "zh",
+   "url": "https://book.douban.com/subject/37930973/",
+   "sources": [
+    "douban"
+   ],
+   "matched": {
+    "categories": [
+     "艺术"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "h:d4ab848393bfa76e",
+   "title": "Artificial Intelligence Made Simple",
+   "subtitle": "",
+   "authors": [
+    "Udaya Jeewan Mailwasagan"
+   ],
+   "publisher": "Amazon KDP",
+   "categories": [
+    "artificial intelligence",
+    "machine learning",
+    "technology",
+    "beginners"
+   ],
+   "published": "2026-01-01",
+   "isbn13": null,
+   "cover": "https://covers.openlibrary.org/b/id/15783204-M.jpg",
+   "description": "",
+   "language": null,
+   "url": "https://openlibrary.org/works/OL47559611W",
+   "sources": [
+    "open_library"
+   ],
+   "matched": {
+    "categories": [
+     "machine learning"
+    ],
+    "publishers": [],
+    "authors": []
+   },
+   "first_seen": "2027-01-01"
+  },
   {
    "id": "h:c5d59399dd0872e4",
    "title": "黎明的祈愿",
